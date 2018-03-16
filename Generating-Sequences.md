@@ -7,4 +7,7 @@ This method can simulate non-coding DNA sequences, coding DNA sequences and amin
 
 ## Output
 
+*Sequences*: A folder with one fasta file per gene of the species tree.
+each fasta alignment contains the simulated sequences obtained at the leaves of the tree, not the internal nodes.
+
 ## Parameters
