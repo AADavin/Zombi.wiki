@@ -65,19 +65,22 @@ changes in the tree topology and for that reason they do not change the identifi
 
 ----------
 
-### Advanced modes for simulating genomes
+## Advanced modes
 
-#### Mode Gb - Branch-wise genome rates
+***
+ 
+
+### Mode Gb - Branch-wise genome rates
 
 In this model, genome event rates are specific for each branch of the species tree. Each time one new lineage emerges, a new value for
 its genome events rates its sampled from a user defined distribution (normal or lognormal), in which the mean corresponds
 to the value of the parent branch and the variance to the branch length
 
-#### Mode Gu - User control of genome rates
+### Mode Gu - User control of genome rates
 
 This model allows the user to fine control the genome rates
 
-#### Mode G
+## Output
 
 **Genomes**: A folder with one file per node of the species tree. Each file contains information about the
 genome composition.  
@@ -123,3 +126,25 @@ Please also notice that in the case of events that affect to several genes, this
  **Profiles**: (Not output by default) Here there is a file called Profiles.tsv that contains the node of the species tree in the columns and the gene families in the rows.
  The entries give the number of copies that each gene family has for each node of the species tree.
  
+## Parameters
+
+**DUPLICATION, TRANSFER, LOSS, INVERSION, TRANSLOCATION, ORIGINATION**
+
+The value for each type of event. 
+
+**DUPLICATION_EXTENSION, TRANSFER_EXTENSION, LOSS_EXTENSION, INVERSION_EXTENSION, TRANSLOCATION_EXTENSION**
+
+The value of the p parameter of a geometric distribution that determines the extension of the genome (measured in number of genes) 
+affected for event
+
+**REPLACEMENT_TRANSFER**
+
+A number between 0 and 1 controling the probability of replacement transfers (they only happen if there is a homologous position in the recipient genome)
+
+**STEM_FAMILIES**
+
+Number of gene families present in the ancestral genome at the root
+
+**MIN_GENOME_SIZE**
+
+The minimal size for a given genome. Smaller genomes will not be affected by losses events
