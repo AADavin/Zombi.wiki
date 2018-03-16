@@ -52,7 +52,7 @@ There are two other events that do not depend intrinsically on genomes but in th
 * **S**: **Speciation**. When a genome arrives at a speciation node, the genome is divided and continues to evolve in both descendant branches
 * **E**: **Extinction**. When a genome arrives at a extinction event, the genome stop its evolution
 
-----------
+
 
 *Some advances details regarding the genes identifiers: You might want to skip this part if you are reading this for the first time*
 
@@ -63,11 +63,9 @@ duplicated genes. When a gene has been transferred, it changes the identifier of
 This way is easy to track the events that have given rise to different tree topologies. Inversions and translocations do not introduce
 changes in the tree topology and for that reason they do not change the identifier of the affected genes.
 
-----------
+
 
 ## Advanced modes
-
-***
  
 
 ### Mode Gb - Branch-wise genome rates
@@ -88,9 +86,9 @@ genome composition.
 **Gene_families**: A folder with one file per gene family. Each file contains information about the
 events taking place in that gene family. There are 3 fields.  
 
- **1. Time**: The time at which the event takes place
- **2. Event**: The type of event that takes place in a given time (S, E, D, T, L, I, C, O and F. F stands for Final, meaning that the gene arrived *alive* till the end of the run)
- **3. Nodes**: Some more information about the kind of event:
+ * **1. Time**: The time at which the event takes place
+*  **2. Event**: The type of event that takes place in a given time (S, E, D, T, L, I, C, O and F. F stands for Final, meaning that the gene arrived *alive* till the end of the run)
+*  **3. Nodes**: Some more information about the kind of event:
 
  **S, D and T**: 6 fields separated by semicolons. This can be better understood looking at the picture:
 
