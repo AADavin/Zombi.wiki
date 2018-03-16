@@ -14,3 +14,11 @@ In this model, speciation and extinction rates are specific for each branch. Eac
 
 ### Mode Ti - Preparing SimuLyon with an input tree by the user
 This model allows the user to input a species tree
+
+## Output
+
+**WholeTree.nwk** The whole species tree including the dead lineages, in newick format
+
+**ExtantTree.nwk** The surviving species tree, in newick format
+
+**Events.tsv**: Events (speciation and extinction) taking place in the species tree
