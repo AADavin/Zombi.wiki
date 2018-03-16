@@ -1,4 +1,5 @@
-### **Generating a genome (G)** ###
+## Basic Mode (G)
+
 
 To generate a genome it is first necessary to simulate a Species Tree using simuLyon. And no, it is not possible to input an externally computed tree, **but it will be in future versions**
 
@@ -63,3 +64,15 @@ This way is easy to track the events that have given rise to different tree topo
 changes in the tree topology and for that reason they do not change the identifier of the affected genes.
 
 ----------
+
+### Advanced modes for simulating genomes
+
+#### Mode Gb - Branch-wise genome rates
+
+In this model, genome event rates are specific for each branch of the species tree. Each time one new lineage emerges, a new value for
+its genome events rates its sampled from a user defined distribution (normal or lognormal), in which the mean corresponds
+to the value of the parent branch and the variance to the branch length
+
+#### Mode Gu - User control of genome rates
+
+This model allows the user to fine control the genome rates
