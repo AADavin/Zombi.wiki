@@ -1,7 +1,7 @@
 ## Basic Mode (G)
 
 
-To generate a genome it is first necessary to simulate a Species Tree using simuLyon. And no, it is not possible to input an externally computed tree, **but it will be in future versions**
+To generate a genome it is first necessary to simulate a Species Tree using simuLyon. If you want to use an user-given tree, please user first the mode Ti
 
 To simulate genomes, simuLyon starts with an ancestral genome at the root, with a given number of genes. For now in the current version, all genes families present in this 
 genome have a single copy (so in this ancestral genome there are no duplicated genes). 
