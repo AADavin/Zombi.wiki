@@ -22,3 +22,22 @@ This model allows the user to input a species tree
 **ExtantTree.nwk** The surviving species tree, in newick format
 
 **Events.tsv**: Events (speciation and extinction) taking place in the species tree
+
+## Parameters 
+
+**STOPPING_RULE**
+
+ - 0: Time stops arriving at TOTAL_TIME
+ - 1: Tree evolves until a total of species = N_LINEAGES (alive) have been generated
+ 
+**TOTAL_TIME**
+
+To use with the stopping rule 0
+
+**N_LINEAGES**
+
+To use in combination with the stopping rule 1. Otherwise is ignored
+
+**SPECIATION, EXTINCTION**
+
+Rates of evolution
