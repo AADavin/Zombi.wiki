@@ -78,6 +78,10 @@ to the value of the parent branch and the variance to the branch length
 
 This model allows the user to fine control the genome rates
 
+### Mode Gs - Evolution of the genome with selection
+
+
+
 ## Output
 
 **Genomes**: A folder with one file per node of the species tree. Each file contains information about the
