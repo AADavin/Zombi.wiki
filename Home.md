@@ -9,8 +9,8 @@ evolution with the modes Ga or Gb.
 
 The parameters are read from a .tsv file that it can be modified with any text editor. 
 
-* Generating a Species Tree (T)
+* [Generating Species Trees (T)](https://github.com/AADavin/SimuLyon/wiki/Generating-Species-Trees)
 
-* Generating Genomes (G)
+* [Generating Genomes (G)](https://github.com/AADavin/SimuLyon/wiki/Generating-Genomes)
 
-* Generating Sequences (S) 
+* [Generating a Sequences (S)](https://github.com/AADavin/SimuLyon/wiki/Generating-Sequences)
