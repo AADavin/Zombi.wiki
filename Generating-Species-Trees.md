@@ -59,6 +59,14 @@ To use with the stopping rule 0. Otherwise is ignored
 
 To use in combination with the stopping rule 1. Otherwise is ignored
 
+**MIN_LINEAGES**
+
+When using with the stopping rule 0, if the alive lineages in the tree are <= MIN_LINEAGES the run will be considered a failure and the program will start again
+
+**MAX_LINEAGES**
+
+If the run attains this number of lineage the simulation is killed ant the progra will start again
+
 **SPECIATION, EXTINCTION**
 
 Rates of evolution for the different events
