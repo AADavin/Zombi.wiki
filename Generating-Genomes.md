@@ -147,7 +147,7 @@ The minimal size for a given genome. Smaller genomes will not be affected by los
 
 0 or 1, indicating whether outputting the Events per branch or not
 
-**PROFILES **
+**PROFILES**
 
 0 or 1, indicating whether outputting the Profile or not
 
