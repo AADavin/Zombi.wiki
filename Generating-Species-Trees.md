@@ -1,19 +1,36 @@
 ## Basic Mode (T)
-SimuLyon uses a Birth-death model to generate a species tree. Lineages can speciate given rise to two new lineages or go extinct over time.
+
+SimuLyon uses a Birth-death model to generate a species tree. Lineages can speciate given rise to two new lineages or go extinct over time. 
+
+python3 simuLyon.py T ./Parameters/SpeciesTreeParameters.tsv ./Output_folder
 
 ## Advanced Modes
 
 ### Mode Tb - Branch-wise extinction and speciation rates
-In this model, speciation and extinction rates are specific for each branch. Each time one new lineage emerges, a new value for its extinction and speciation rates its sampled from a user defined distribution (uniform, normal or lognormal). The difference with the previous model it is that rates are independently sample each time a new lineage emerge.
 
-### Mode Ta - Autocorrelation of extinction and speciation rates
-In this model, speciation and extinction rates are specific for each branch. Each time one new lineage emerges, a new value for its extinction and speciation rates its sampled from a user defined distribution (normal or lognormal), in which the mean corresponds to the value of the parent branch and the variance to the branch length
+In this model, speciation and extinction rates are specific for each branch. Each time one new lineage emerges, a new value for its extinction and speciation rates its sampled from a user defined distribution (uniform, normal or lognormal). 
 
 ### Mode Tp - Fine control of population
-This model allows the user to fine control the size of the population
+
+This model allows the user to fine control the size of the population. The user must give in a line different times followed by the goal population size for each time, as in:
+
+TIME1-POPULATIONGOAL1;TIME2-POPULATIONGOAL2; TIMEn-POPULATIONGOALn
+
+For instance:
+
+`POPULATION_SIZES 100-200;300-15000;500-50`
+
+By running this, the simulation runs for 500 units of time. In the first 100 units of time, the population goal is 200. First, as we have only one lineage alive at the beginning (the root), there will be only speciation events at the rate given by the user until the population size is attained. If the population size is attained before the time is 100, then the population will reach an equilibrium, in which there is a turnover of species at the rate given by the parameter **TURNOVER**. Then, after time 100, the new population goal is 15000. The same process is repeated. Only speciations will take place until the new goal is attained. After time 300, the population goal is 50. In this case, only extinctions will take place until this final goal is attained. The simulation will end up when time == 500
 
 ### Mode Ti - Preparing SimuLyon with an input tree by the user
-This model allows the user to input a species tree
+
+This model allows the user to input a species tree. In this case, the command is:
+
+python3 simuLyon.py Ti YourTreeFileInNewick ./Output_folder
+
+This command will translate your tree into a file with the events taken place on it, something used by the other modes of Simulyon. If you want to simulate genomes in your own tree, running this command is a prerequisite.
+
+Watch out! **Your tree must be ultrametric**, otherwise SimuLyon has no way to know which species survive till the present time
 
 ## Output
 
