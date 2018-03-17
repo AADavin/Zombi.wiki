@@ -133,7 +133,7 @@ A number between 0 and 1 controlling the probability of replacement transfers (t
 
 **TRANSFER_PREFERENCE**
 * 0: If the recipient genome is chosen at random out of all the contemporary lineages alive
-* 1: If the recipient genome is chosen at random out of all the contemporary lineages alive, with a probability inversely proportional to the logarithm of the phylogenetic distance
+* 1: If the recipient genome is chosen at random out of all the contemporary lineages alive, with a probability inversely proportional to the phylogenetic distance
 
 **STEM_FAMILIES**
 
