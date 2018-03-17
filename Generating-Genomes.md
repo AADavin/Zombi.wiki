@@ -3,7 +3,7 @@
 
 To generate a genome it is first necessary to simulate a Species Tree using simuLyon. If you want to use an user-given tree, please user first the mode Ti
 
-To simulate genomes, simuLyon starts with an ancestral genome at the root, with a given number of genes. For now in the current version, all genes families present in this 
+To simulate genomes, simuLyon starts with an ancestral genome at the root, with a given number of genes. In the current version, all genes families present in this 
 genome have a single copy (so in this ancestral genome there are no duplicated genes). 
 
 A genome is an ordered collection of genes. So if we begin with a genome that has 5 genes, what we see is something like
@@ -33,35 +33,30 @@ Genomes evolve undergoing a series of events:
 * **I:** **Inversions**. A segment of the genome inverts its position
 * **O:** **Originations**. A new gene family appears and it is inserted in a random position
 
-The rates in this case are **genome-wise**. For instance, a duplication rate of 3 means 3 duplication events per genome per unit of time.
+The rates are **genome-wise**. For instance, a duplication rate of 3 means 3 duplication events per genome per unit of time.
 
 There is also an additional rate for each event. This is called the **extension_rate**. This number (between 0 and 1) is
 the p parameters of a **geometric distribution** that controls the length of the affected segment.
 
 For example, if DUPLICATION_EXTENSION == 1, the extension of the segment duplicated will be always 1 (meaning that only one gene is duplicated at a time)
 
-By changing this parameter we can fine tune the extension associated to the different events. If inversions affect normally large chunks of the genome,
+By changing this parameter we can fine tune the extension associated with the different events. If inversions affect normally large chunks of the genome,
 it suffices to use a low p.
 
-Origination of new gene families are always of size 1, meaning that it is not possible to have an origination of two gene families in the same step of time.
-Once that the full evolution of genomes has been simulated, simuLyon prints also the gene trees associated to the different gene families, all the events taking place
+Origination of new gene families is always of size 1, meaning that it is not possible to have an origination of two gene families in the same step of time.
+Once that the full evolution of genomes has been simulated, simuLyon prints also the gene trees associated with the different gene families, all the events taking place
 in each gene family, the events taking place in each branch and the genomes of each node in the species tree.
 
 There are two other events that do not depend intrinsically on genomes but in the species tree that is used to simulate genome evolution
 
 * **S**: **Speciation**. When a genome arrives at a speciation node, the genome is divided and continues to evolve in both descendant branches
-* **E**: **Extinction**. When a genome arrives at a extinction event, the genome stop its evolution
-
-
+* **E**: **Extinction**. When a genome arrives at an extinction event, the genome stop its evolution
 
 *Some advances details regarding the genes identifiers: You might want to skip this part if you are reading this for the first time*
 
 Events that introduce nodes in the topology of the gene tree, change the identifier of the gene.
-For example, let us say that in the root we have a gene whose identifier is 1. If the genome where the gene undergoes a speciation,
-the two branches will inherit: one a gene whose identifier is 2 and the other one 3. A duplication will change also the identifiers of the
-duplicated genes. When a gene has been transferred, it changes the identifier of the gene remaining in the genome and in the recipient genome.
-This way is easy to track the events that have given rise to different tree topologies. Inversions and translocations do not introduce
-changes in the tree topology and for that reason they do not change the identifier of the affected genes.
+For example, let us say that in the root we have a gene whose identifier is 1. If the genome where the gene undergoes a speciation, the two branches will inherit: one a gene whose identifier is 2 and the other one 3. A duplication will change also the identifiers of the duplicated genes. When a gene has been transferred, it changes the identifier of the gene remaining in the genome and in the recipient genome.
+This way is easy to track the events that have given rise to different tree topologies. Inversions and translocations do not introduce changes in the tree topology and for that reason, they do not change the identifier of the affected genes.
 
 
 
@@ -70,17 +65,11 @@ changes in the tree topology and for that reason they do not change the identifi
 
 ### Mode Gb - Branch-wise genome rates
 
-In this model, genome event rates are specific for each branch of the species tree. Each time one new lineage emerges, a new value for
-its genome events rates its sampled from a user defined distribution (normal or lognormal), in which the mean corresponds
-to the value of the parent branch and the variance to the branch length
+In this model, genome event rates are specific for each branch of the species tree. Each time one new lineage emerges, a new value for its genome events rates its sampled from a user-defined distribution (uniform, normal or lognormal)
 
 ### Mode Gu - User control of genome rates
 
 This model allows the user to fine control the genome rates
-
-### Mode Gs - Evolution of the genome with selection
-
-
 
 ## Output
 
@@ -124,8 +113,7 @@ So for example, if we go to the file n2_branchevents and we find the event L aff
 
 Please also notice that in the case of events that affect to several genes, this will be reflected in the first column (several events taking place at the same unit of time)
   
-   
- **Profiles**: (Not output by default) Here there is a file called Profiles.tsv that contains the node of the species tree in the columns and the gene families in the rows.
+   **Profiles**: (Not output by default) Here there is a file called Profiles.tsv that contains the node of the species tree in the columns and the gene families in the rows.
  The entries give the number of copies that each gene family has for each node of the species tree.
  
 ## Parameters
@@ -137,11 +125,15 @@ The value for each type of event.
 **DUPLICATION_EXTENSION, TRANSFER_EXTENSION, LOSS_EXTENSION, INVERSION_EXTENSION, TRANSLOCATION_EXTENSION**
 
 The value of the p parameter of a geometric distribution that determines the extension of the genome (measured in number of genes) 
-affected for event
+affected by an event
 
 **REPLACEMENT_TRANSFER**
 
-A number between 0 and 1 controling the probability of replacement transfers (they only happen if there is a homologous position in the recipient genome)
+A number between 0 and 1 controlling the probability of replacement transfers (they only happen if there is a homologous position in the recipient genome)
+
+**TRANSFER_PREFERENCE**
+* 0: If the recipient genome is chosen at random out of all the contemporary lineages alive
+* 1: If the recipient genome is chosen at random out of all the contemporary lineages alive, with a probability inversely proportional to the logarithm of the phylogenetic distance
 
 **STEM_FAMILIES**
 
@@ -150,3 +142,15 @@ Number of gene families present in the ancestral genome at the root
 **MIN_GENOME_SIZE**
 
 The minimal size for a given genome. Smaller genomes will not be affected by losses events
+
+**EVENTS_PER_BRANCH** 
+
+0 or 1, indicating whether outputting the Events per branch or not
+
+**PROFILES **
+
+0 or 1, indicating whether outputting the Profile or not
+
+**GENE_TREES**
+
+0 or 1, indicating whether outputting the Gene Trees or not
