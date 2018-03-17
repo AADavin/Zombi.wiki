@@ -2,15 +2,19 @@
 
 SimuLyon uses a Birth-death model to generate a species tree. Lineages can speciate given rise to two new lineages or go extinct over time. 
 
-python3 simuLyon.py T ./Parameters/SpeciesTreeParameters.tsv ./Output_folder
+`python3 simuLyon.py T ./Parameters/SpeciesTreeParameters.tsv ./Output_folder`
 
 ## Advanced Modes
 
 ### Mode Tb - Branch-wise extinction and speciation rates
 
+`python3 simuLyon.py Tb ./Parameters/SpeciesTreeParameters.tsv ./Output_folder`
+
 In this model, speciation and extinction rates are specific for each branch. Each time one new lineage emerges, a new value for its extinction and speciation rates its sampled from a user defined distribution (uniform, normal or lognormal). 
 
 ### Mode Tp - Fine control of population
+
+`python3 simuLyon.py Tp ./Parameters/SpeciesTreeParameters.tsv ./Output_folder`
 
 This model allows the user to fine control the size of the population. The user must give in a line different times followed by the goal population size for each time, as in:
 
@@ -24,7 +28,7 @@ By running this, the simulation runs for 500 units of time. In the first 100 uni
 
 ### Mode Ti - Preparing SimuLyon with an input tree by the user
 
-This model allows the user to input a species tree. In this case, the command is:
+This model allows the user to input a species tree. In this case, the command is slightly different:
 
 python3 simuLyon.py Ti YourTreeFileInNewick ./Output_folder
 
@@ -49,7 +53,7 @@ Watch out! **Your tree must be ultrametric**, otherwise SimuLyon has no way to k
  
 **TOTAL_TIME**
 
-To use with the stopping rule 0
+To use with the stopping rule 0. Otherwise is ignored
 
 **N_LINEAGES**
 
@@ -57,4 +61,13 @@ To use in combination with the stopping rule 1. Otherwise is ignored
 
 **SPECIATION, EXTINCTION**
 
-Rates of evolution
+Rates of evolution for the different events
+
+**TURNOVER**
+
+Specific for mode Tp, it controls the rate at which new species appear and disappear at the equilibrium. Each time a turnover takes place, two random lineages are chosen. One goes extinct and the other speciates.
+
+**POPULATION_SIZES**
+
+Specific for mode Tp, refer to the section above to understand
+
