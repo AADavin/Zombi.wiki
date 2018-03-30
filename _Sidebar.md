@@ -2,3 +2,4 @@
 * [Generating Species Trees](https://github.com/AADavin/SimuLyon/wiki/Generating-Species-Trees/)
 * [Generating Genomes](https://github.com/AADavin/SimuLyon/wiki/Generating-Genomes/)
 * [Generating Sequences](https://github.com/AADavin/SimuLyon/wiki/Generating-Sequences/)
+* [Sampling Species](https://github.com/AADavin/SimuLyon/wiki/Sampling-species)
