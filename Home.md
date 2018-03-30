@@ -30,3 +30,18 @@ The letter before the colon indicates the type of distribution (f fixed, u unifo
 
 If you launch SimuLyon in the mode T with the next parameters, the speciation rate will be 4, and the extinction rate will be sampled once at the beginning from a normal distribution of mean 2 and standard deviation 0.5. Watch out! If the sampled value is negative, the returned value will be the absolute value
 
+# Sampling species
+
+It is possible that we need to obtain a sample of all the surviving species in our datasets. In that case, we can resort to the script SpeciesSampler to prune the existing species and gene trees. The usage is
+
+python SpeciesSampler Mode ExperimentFolder
+
+This will generate new datasets in which the species that have been not sampled are removed from the output. The modes are:
+
+i: The user gives a file with the species that must be preserved (one species per line).
+r: The user gives a number between 0 and 1 to determine the fraction of species that are randomly sampled
+n: The user gives the total number of lineages that will be randomly sampled
+w: The user gives a file (.tsv) with the name of each lineage in the species tree and the probabilities of sampling that lineage. If the numbers add up to a number over 1, the values are normalized.
+
+Samples are created in ./ExperimentFolder/SAMPLES
+
