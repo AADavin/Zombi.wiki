@@ -36,7 +36,7 @@ If you launch SimuLyon in the mode T with the next parameters, the speciation ra
 
 It is possible that we need to obtain a sample of all the surviving species in our datasets. In that case, we can resort to the script SpeciesSampler to prune the existing species and gene trees. The usage is
 
-python SpeciesSampler Mode ExperimentFolder
+`python SpeciesSampler Mode ExperimentFolder`
 
 This will generate new datasets in which the species that have been not sampled are removed from the output. The modes are:
 
