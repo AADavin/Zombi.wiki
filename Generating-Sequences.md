@@ -1,9 +1,29 @@
 ## **Generating sequences (S)**
 
-With this method it is possible to simulate an alignment for each gene that evolve inside the species tree.
+With this method, it is possible to simulate an alignment for each gene that evolve inside the species tree.
 This method can simulate non-coding DNA sequences, coding DNA sequences and amino-acids sequences.
 
+Sequences are simulated along the branches of the species tree, considering that the branch-length of the gene trees output by the mode G is measured in units of time. 
+
 ## Advanced modes
+
+### Mode Su - User control of substitution rates
+
+It is possible to consider that certain lineages evolve at different paces in the species tree and that different gene families can also evolve at different speeds. For this reason, it is possible to include two multipliers. The Species substitution rate multiplier and the gene family substitution rate multiplier. 
+
+The number of substitutions taking place in a branch is computed by
+
+Branch length (time) * substitution_rate_multiplier_species * substitution_rate_multiplier_gene_family
+
+To run this, first you need to prepare the rates files:
+
+`python G RateCustomizer.py ExperimentFolder`
+
+This will create two files:
+
+* SpeciesSubsitutionRates.tsv
+* GeneFamilySubsitutionRates.tsv
+
 
 ## Output
 
