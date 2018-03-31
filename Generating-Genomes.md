@@ -86,6 +86,11 @@ Each line corresponds to a node of the species tree. The different column corres
 
 Similar to the previous file, but with the values for the extension parameters
 
+To launch this mode, then simply write
+
+`python simuLyon Gu GenomeParametersFile.tsv ExperimentFolder`
+
+The rates will be read from the files just generated. Watch out, if you try to run the mode Gu before having generated those files, an error message will appear
 
 ## Output
 
