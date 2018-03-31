@@ -152,10 +152,6 @@ affected by an event
 
 A number between 0 and 1 controlling the probability of replacement transfers (they only happen if there is a homologous position in the recipient genome)
 
-**TRANSFER_PREFERENCE**
-* 0: If the recipient genome is chosen at random out of all the contemporary lineages alive
-* 1: If the recipient genome is chosen at random out of all the contemporary lineages alive, with a probability inversely proportional to the phylogenetic distance
-
 **STEM_FAMILIES**
 
 Number of gene families present in the ancestral genome at the root
