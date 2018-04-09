@@ -17,12 +17,16 @@ Branch length (time) * substitution_rate_multiplier_species * substitution_rate_
 
 To run this, first you need to prepare the rates files:
 
-`python G RateCustomizer.py ExperimentFolder`
+`python RateCustomizer.py S SequenceParameters.tsv ExperimentFolder`
 
 This will create two files:
 
-* SpeciesSubsitutionRates.tsv
-* GeneFamilySubsitutionRates.tsv
+* GT_SubsitutionRates.tsv
+* ST_SubsitutionRates.tsv
+
+Then, you can launch the simulation of sequences by running 
+
+`python simuLyon.py Su SequenceParameters.tsv ExperimentFolder`
 
 
 ## Output
