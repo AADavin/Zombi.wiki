@@ -171,3 +171,7 @@ The minimal size for a given genome. Smaller genomes will not be affected by los
 **GENE_TREES**
 
 0 or 1, indicating whether outputting the Gene Trees or not
+
+**RECONCILED_TREES**
+
+0 or 1, indicating whether outputting the reconciled trees in format [RecPhyloXML](http://phylariane.univ-lyon1.fr/recphyloxml/) or not
