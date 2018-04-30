@@ -1,10 +1,9 @@
 ## Basic Mode (G)
 
 
-To generate a genome it is first necessary to simulate a Species Tree using simuLyon. If you want to use an user-given tree, please user first the mode Ti
+To generate a genome it is first necessary to simulate a Species Tree using **Zombi**. If you want to use an user-given tree, please user first the mode Ti
 
-To simulate genomes, simuLyon starts with an ancestral genome at the root, with a given number of genes. In the current version, all genes families present in this 
-genome have a single copy (so in this ancestral genome there are no duplicated genes). 
+To simulate genomes, Zombi starts with an ancestral genome at the root, with a given number of genes. In the current version, all genes families present in this genome have a single copy (so in this ancestral genome there are no duplicated genes). 
 
 A genome is an ordered collection of genes. So if we begin with a genome that has 5 genes, what we see is something like
 
@@ -44,7 +43,7 @@ By changing this parameter we can fine tune the extension associated with the di
 it suffices to use a low p.
 
 Origination of new gene families is always of size 1, meaning that it is not possible to have an origination of two gene families in the same step of time.
-Once that the full evolution of genomes has been simulated, simuLyon prints also the gene trees associated with the different gene families, all the events taking place
+Once that the full evolution of genomes has been simulated, **Zombi** prints also the gene trees associated with the different gene families, all the events taking place
 in each gene family, the events taking place in each branch and the genomes of each node in the species tree.
 
 There are two other events that do not depend intrinsically on genomes but in the species tree that is used to simulate genome evolution
@@ -88,7 +87,7 @@ Similar to the previous file, but with the values for the extension parameters
 
 To launch this mode, then simply write
 
-`python simuLyon Gu GenomeParametersFile.tsv ExperimentFolder`
+`python **Zombi** Gu GenomeParametersFile.tsv ExperimentFolder`
 
 The rates will be read from the files just generated. Watch out, if you try to run the mode Gu before having generated those files, an error message will appear
 
@@ -106,7 +105,7 @@ events taking place in that gene family. There are 3 fields.
 
  **S, D and T**: 6 fields separated by semicolons. This can be better understood looking at the picture:
 
-[nodescode]: https://github.com/AADavin/SimuLyon/blob/master/Images/NodesCode.png "Nodes codes"
+[nodescode]: https://github.com/AADavin/Zombi/blob/master/Images/NodesCode.png "Nodes codes"
 ![alt text][nodescode]
 
 * **L, I, C, O and F**: 2 fields separated by semicolons. First, the species tree branch where the event takes place and second, the identifier of the gene affected
