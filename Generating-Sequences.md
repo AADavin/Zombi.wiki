@@ -26,7 +26,7 @@ This will create two files:
 
 Then, you can launch the simulation of sequences by running 
 
-`python simuLyon.py Su SequenceParameters.tsv ExperimentFolder`
+`python Zombi.py Su SequenceParameters.tsv ExperimentFolder`
 
 
 ## Output
