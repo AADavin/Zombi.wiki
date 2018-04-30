@@ -1,6 +1,6 @@
 ## The three main modes
 
-There are **three main modes** to run simuLyon: **T** (species Tree), **G** (Genomes) and  **S** (Sequences) 
+There are **three main modes** to run **Zombi**: **T** (species Tree), **G** (Genomes) and  **S** (Sequences) 
 
 You must run the computations in sequential order. This means that:
 Computing **genomes** requires having computed previously a species tree computed with the mode T. 
