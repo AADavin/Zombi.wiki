@@ -8,11 +8,11 @@ Computing **sequences** requires having computed previously **genomes** with the
 
 Each main mode has different advanced options explained in each of the following sections:
 
-* [Generating Species Trees (T)](https://github.com/AADavin/SimuLyon/wiki/Generating-Species-Trees)
+* [Generating Species Trees (T)](https://github.com/AADavin/ZOMBI/wiki/Generating-Species-Trees)
 
-* [Generating Genomes (G)](https://github.com/AADavin/SimuLyon/wiki/Generating-Genomes)
+* [Generating Genomes (G)](https://github.com/AADavin/ZOMBI/wiki/Generating-Genomes)
 
-* [Generating a Sequences (S)](https://github.com/AADavin/SimuLyon/wiki/Generating-Sequences)
+* [Generating a Sequences (S)](https://github.com/AADavin/ZOMBI/wiki/Generating-Sequences)
 
 ***
 
