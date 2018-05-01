@@ -28,7 +28,7 @@ EXTINCTION n:2,0.5
 
 The letter before the colon indicates the type of distribution (f fixed, u uniform, n normal, l lognormal)
 
-If you launch SimuLyon in the mode T with the next parameters, the speciation rate will be 4, and the extinction rate will be sampled once at the beginning from a normal distribution of mean 2 and standard deviation 0.5. Watch out! If the sampled value is negative, the returned value will be the absolute value
+If you launch **Zombi** in the mode T with the next parameters, the speciation rate will be 4, and the extinction rate will be sampled once at the beginning from a normal distribution of mean 2 and standard deviation 0.5. Watch out! If the sampled value is negative, the returned value will be the absolute value
 
 ***
 
