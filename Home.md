@@ -1,3 +1,7 @@
+## Introduction
+
+Zombi is a simulator of evolution that accounts for dead lineages.This feature makes it especially interesting for those studying organisms in which there exists Lateral Gene Transfers, since transfer events normally take place between lineages that have left no surviving descendants. However, it is possible to use it simply as a tool to create different a wide range of evolutionary scenarios. Zombi uses a Birth-death model to generate a species tree and then it simulates the evolution of genomes along this species tree. Genomes evolve undergoing events of duplication, transfer, loss, translocation and inversion. Each event can affect a region of variable length in the genome. Finally, it is possible to simulate also the evolution of the sequences along the branches of the different gene trees. 
+
 ## The three main modes
 
 There are **three main modes** to run **Zombi**: **T** (species Tree), **G** (Genomes) and  **S** (Sequences) 
