@@ -1,11 +1,11 @@
 ## Basic Mode (G)
 
 
-To generate a genome it is first necessary to simulate a Species Tree using **Zombi**. If you want to use an user-given tree, please user first the mode Ti
+To generate a genome it is first necessary to simulate a Species Tree using **Zombi**. If you want to use an user-given tree, please use first the mode Ti.
 
-To simulate genomes, Zombi starts with an ancestral genome at the root, with a given number of genes. In the current version, all genes families present in this genome have a single copy (so in this ancestral genome there are no duplicated genes). 
+To simulate genomes, Zombi starts with an ancestral genome at the origin of time, with a given number of genes. In the current version, all genes families present in this genome have a single copy.
 
-A genome is an ordered collection of genes. So if we begin with a genome that has 5 genes, what we see is something like
+A genome is an ordered collection of genes. So if we begin with a genome that has 4 genes, what we see is something like
 
 
 | Position | Gene_family | Orientation | Id |
@@ -14,11 +14,9 @@ A genome is an ordered collection of genes. So if we begin with a genome that ha
 | 1        | 2           | -           | 1  |
 | 2        | 3           | +           | 1  |
 | 3        | 4           | +           | 1  |
-| 4        | 5           | -           | 1  |
-
 
 The meaning of this is:
-* Position: The position in the genome. The genome is circular, so the position 4 is adjacent to the position 3 and 0
+* Position: The position in the genome. **The genome is circular**, so the position 4 is adjacent to the position 3 and 0
 * Gene_family: The identifier of the gene family
 * Orientation: The orientation of that gene in the genome
 * Id: The identifier of the gene.
@@ -39,8 +37,7 @@ the p parameters of a **geometric distribution** that controls the length of the
 
 For example, if DUPLICATION_EXTENSION == 1, the extension of the segment duplicated will be always 1 (meaning that only one gene is duplicated at a time)
 
-By changing this parameter we can fine tune the extension associated with the different events. If inversions affect normally large chunks of the genome,
-it suffices to use a low p.
+By changing this parameter we can fine tune the extension associated with the different events. If we want that inversions affect normally large chunks of the genome, it suffices to use a low p.
 
 Origination of new gene families is always of size 1, meaning that it is not possible to have an origination of two gene families in the same step of time.
 Once that the full evolution of genomes has been simulated, **Zombi** prints also the gene trees associated with the different gene families, all the events taking place
@@ -50,6 +47,11 @@ There are two other events that do not depend intrinsically on genomes but in th
 
 * **S**: **Speciation**. When a genome arrives at a speciation node, the genome is divided and continues to evolve in both descendant branches
 * **E**: **Extinction**. When a genome arrives at an extinction event, the genome stop its evolution
+
+An example of how genomes evolve can be seen in the next figure:
+
+[genomeevolution]: https://github.com/AADavin/Zombi/blob/master/Images/GenomeEvolution.png "GenomeEvolution"
+![alt text][genomeevolution]
 
 *Some advances details regarding the genes identifiers: You might want to skip this part if you are reading this for the first time*
 
