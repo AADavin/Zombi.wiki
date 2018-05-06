@@ -157,7 +157,7 @@ A number between 0 and 1 controlling the probability of replacement transfers (t
 
 **STEM_FAMILIES**
 
-Number of gene families present in the ancestral genome at the root
+Number of gene families present in the ancestral genome at the Original Genome
 
 **MIN_GENOME_SIZE**
 
