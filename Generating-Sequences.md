@@ -1,9 +1,6 @@
 ## **Basic mode (S)**
 
-With this method, it is possible to simulate an alignment for each gene that evolve inside the species tree.
-This method can simulate non-coding DNA sequences, coding DNA sequences and amino-acids sequences.
-
-Sequences are simulated along the branches of the species tree, considering that the branch-length of the gene trees output by the mode G is measured in units of time. 
+With this method, it is possible to simulate an alignment (nucleotides, proteins or codons) for each gene that evolve inside the species tree. Sequences are simulated along the branches of the species tree, considering that the branch-length of the gene trees output by the G mode is measured in units of time. 
 
 ## Advanced modes
 
@@ -31,7 +28,11 @@ Then, you can launch the simulation of sequences by running
 
 ## Output
 
-*Sequences*: A folder with one fasta file per gene of the species tree.
+*Sequences*: A folder with two fasta file per gene of the species tree.
 each fasta alignment contains the simulated sequences obtained at the leaves of the tree, not the internal nodes.
 
 ## Parameters
+
+**SEQUENCE** codon, amino-acid or nucleotide
+**VERBOSE ** If 1, it inputs the name of the gene family being computed
+
