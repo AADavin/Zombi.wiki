@@ -73,7 +73,7 @@ This model allows the user to fine control the genome rates. Three additional fi
 
 The files can be generated with the help of the script RateCustomizer. To launch it, just type:
 
-`python RateCustomizer.py ExperimentFolder`
+`python RateCustomizer.py G ./Parameters/GenomeParameters.tsv ExperimentFolder`
 
 The tree files will be created in the folder ExperimentFolder/G/Rates. You can modify those files to select the rates per branch for each kind of event:
 
