@@ -4,7 +4,7 @@ With this method, it is possible to simulate an alignment (nucleotides, proteins
 
 ## Advanced modes
 
-### Mode Su - User control of substitution rates
+### Su Mode - User control of substitution rates
 
 It is possible to consider that certain lineages evolve at different paces in the species tree and that different gene families can also evolve at different speeds. For this reason, it is possible to include two multipliers. The Species substitution rate multiplier and the gene family substitution rate multiplier. 
 
