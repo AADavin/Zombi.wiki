@@ -1,6 +1,6 @@
 ## Basic Mode (T)
 
-**Zombi** uses a Birth-death model to generate a species tree. Lineages can speciate given rise to two new lineages or go extinct over time. 
+**Zombi** uses a Birth-death model to generate a species tree. Lineages can speciate given rise to two new lineages or go extinct over time. The usage is:
 
 `python3 Zombi.py T ./Parameters/SpeciesTreeParameters.tsv ./Output_folder`
 
