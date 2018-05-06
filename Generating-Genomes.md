@@ -91,7 +91,7 @@ Similar to the previous file, but with the values for the extension parameters
 
 To launch this mode, then simply write
 
-`python **Zombi** Gu GenomeParametersFile.tsv ExperimentFolder`
+`python Zombi Gu GenomeParametersFile.tsv ExperimentFolder`
 
 The rates will be read from the files just generated. Watch out, if you try to run the mode Gu before having generated those files, an error message will appear
 
