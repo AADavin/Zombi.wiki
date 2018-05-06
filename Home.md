@@ -1,6 +1,6 @@
 ## Introduction
 
-Zombi is a flexible platform of genome evolution written in Python 3.6 and can be used to generate species trees, genomes, gene trees or sequences.
+Zombi is a flexible platform of genome evolution written in Python 3.6 that can be used to generate species trees, genomes, gene trees or sequences.
 
 ## The three main modes
 
