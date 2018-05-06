@@ -1,14 +1,14 @@
 ## Introduction
 
-Zombi is a simulator of evolution that accounts for dead lineages. This feature makes it especially interesting for those studying organisms in which there exists Lateral Gene Transfers since transfer events normally take place between lineages that have left no surviving descendants. However, it is possible to use it simply as a tool to create different a wide range of evolutionary scenarios. Zombi uses a Birth-death model to generate a species tree and then it simulates the evolution of genomes along this species tree. Genomes evolve undergoing events of duplication, transfer, loss, translocation and inversion. Each event can affect a region of variable length in the genome. Finally, it is possible to simulate also the evolution of the sequences along the branches of the different gene trees. 
+Zombi is a flexible platform of genome evolution written in Python 3.6 and can be used to generate species trees, genomes, gene trees or sequences.
 
 ## The three main modes
 
 There are **three main modes** to run **Zombi**: **T** (species Tree), **G** (Genomes) and  **S** (Sequences) 
 
 You must run the computations in sequential order. This means that:
-Computing **genomes** requires having computed previously a species tree computed with the mode T. 
-Computing **sequences** requires having computed previously **genomes** with the mode G.
+Computing **genomes** requires having computed previously a species tree computed with the T mode, 
+Computing **sequences** requires having computed previously **genomes** with the G mode.
 
 Each main mode has different advanced options explained in each of the following sections:
 
@@ -32,7 +32,7 @@ EXTINCTION n:2,0.5
 
 The letter before the colon indicates the type of distribution (f fixed, u uniform, n normal, l lognormal)
 
-If you launch **Zombi** in the mode T with the next parameters, the speciation rate will be 4, and the extinction rate will be sampled once at the beginning from a normal distribution of mean 2 and standard deviation 0.5. Watch out! If the sampled value is negative, the returned value will be the absolute value
+If you launch **Zombi** in the T mode with those parameters, the speciation rate will be 4, and the extinction rate will be sampled once at the beginning from a normal distribution of mean 2 and standard deviation 0.5. Watch out! If the sampled value is negative, the returned value will be the absolute value
 
 ***
 
