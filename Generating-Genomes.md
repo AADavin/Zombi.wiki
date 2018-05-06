@@ -1,7 +1,7 @@
 ## Basic Mode (G)
 
 
-To generate a genome it is first necessary to simulate a Species Tree using **Zombi**. If you want to use an user-given tree, please use first the mode Ti.
+To generate a genome it is first necessary to simulate a Species Tree using **Zombi**. If you want to use an user-given tree, please use first the Ti mode.
 
 To simulate genomes, Zombi starts with an ancestral genome at the origin of time, with a given number of genes. In the current version, all genes families present in this genome have a single copy.
 
@@ -63,9 +63,9 @@ This way is easy to track the events that have given rise to different tree topo
 
 ## Advanced modes
  
-### Mode Gu - User control of genome rates
+###  Gu - User control of genome rates
 
-This model allows the user to fine control the genome rates. Three additional files are needed
+This mode allows the user to fine control the genome rates. Three additional files are needed
 
 * Transfer_rates.tsv
 * Event_rates.tsv
@@ -93,7 +93,7 @@ To launch this mode, then simply write
 
 `python Zombi Gu GenomeParametersFile.tsv ExperimentFolder`
 
-The rates will be read from the files just generated. Watch out, if you try to run the mode Gu before having generated those files, an error message will appear
+The rates will be read from the files just generated. Watch out, if you try to run the Gu mode before having generated those files, an error message will appear
 
 ## Output
 
