@@ -6,17 +6,17 @@
 
 ## Advanced Modes
 
-### Mode Tb - Branch-wise extinction and speciation rates
+### Tb Mode  - Branch-wise extinction and speciation rates
 
 `python3 Zombi.py Tb ./Parameters/SpeciesTreeParameters.tsv ./Output_folder`
 
-In this model, speciation and extinction rates are specific for each branch. Each time one new lineage emerges, a new value for its extinction and speciation rates its sampled from a user defined distribution (uniform, normal or lognormal). 
+In this mode, speciation and extinction rates are specific for each branch. Each time one new lineage emerges, a new value for its extinction and speciation rates its sampled from a user defined distribution (uniform, normal or lognormal). 
 
-### Mode Tp - Fine control of population
+### Tp Mode - Fine control of population
 
 `python3 Zombi.py Tp ./Parameters/SpeciesTreeParameters.tsv ./Output_folder`
 
-This model allows the user to fine control the size of the population. The user must give in a line different times followed by the goal population size for each time, as in:
+This mode allows the user to fine control the size of the population. The user must give in a line different times followed by the goal population size for each time, as in:
 
 TIME1-POPULATIONGOAL1;TIME2-POPULATIONGOAL2; TIMEn-POPULATIONGOALn
 
@@ -26,9 +26,9 @@ For instance:
 
 By running this, the simulation runs for 500 units of time. In the first 100 units of time, the population goal is 200. First, as we have only one lineage alive at the beginning (the root), there will be only speciation events at the rate given by the user until the population size is attained. If the population size is attained before the time is 100, then the population will reach an equilibrium, in which there is a turnover of species at the rate given by the parameter **TURNOVER**. Then, after time 100, the new population goal is 15000. The same process is repeated. Only speciations will take place until the new goal is attained. After time 300, the population goal is 50. In this case, only extinctions will take place until this final goal is attained. The simulation will end up when time == 500
 
-### Mode Ti - Preparing Zombi with an input tree by the user
+### Ti Mode - Preparing Zombi with an input tree by the user
 
-This model allows the user to input a species tree. In this case, the command is slightly different:
+This mode allows the user to input a species tree. In this case, the command is slightly different:
 
 python3 Zombi.py Ti YourTreeFileInNewick ./Output_folder
 
@@ -65,7 +65,7 @@ When using with the stopping rule 0, if the alive lineages in the tree are <= MI
 
 **MAX_LINEAGES**
 
-If the run attains this number of lineage the simulation is killed ant the progra will start again
+If the run attains this number of lineage the simulation is killed ant the program will start again
 
 **SPECIATION, EXTINCTION**
 
@@ -73,9 +73,9 @@ Rates of evolution for the different events
 
 **TURNOVER**
 
-Specific for mode Tp, it controls the rate at which new species appear and disappear at the equilibrium. Each time a turnover takes place, two random lineages are chosen. One goes extinct and the other speciates.
+Specific for Tp mode, it controls the rate at which new species appear and disappear at the equilibrium. Each time a turnover takes place, two random lineages are chosen. One goes extinct and the other speciates.
 
 **POPULATION_SIZES**
 
-Specific for mode Tp, refer to the section above to understand
+Specific for Tp mode, refer to the section above to understand
 
