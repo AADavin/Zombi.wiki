@@ -33,7 +33,15 @@ each fasta alignment contains the simulated sequences obtained at the leaves of 
 
 ## Parameters
 
-**SEQUENCE**: codon, amino-acid or nucleotide
+**SCALING**
 
-**VERBOSE**: If 1, it inputs the name of the gene family being computed
+Number of substitutions per unit of time
+
+**SEQUENCE**
+
+codon, amino-acid or nucleotide
+
+**VERBOSE**
+
+ If 1, it inputs the name of the gene family being computed
 
