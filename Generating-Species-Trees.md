@@ -38,7 +38,7 @@ Watch out! **Your tree must be ultrametric**, otherwise, Zombi has no way to kno
 
 ## Output
 
-**WholeTree.nwk** The whole species tree including the dead lineages, in newick format
+**CompleteTree.nwk** The complete species tree including the dead lineages, in newick format
 
 **ExtantTree.nwk** The surviving species tree, in newick format
 
