@@ -118,7 +118,7 @@ events taking place in that gene family. There are 3 fields.
  
  There are two types of trees:
  
- * **_wholetree.nwk**: A tree showing the whole evolution of that gene family
+ * **_completetree.nwk**: A tree showing the complete evolution of that gene family
  * **_prunedtree.nwk**: A tree in which the genes that have not survived till the present time have been removed. **Normally you want to use this tree!**
 
 It is also possible to output the reconciled trees in the format [RecPhyloXML](http://phylariane.univ-lyon1.fr/recphyloxml/) 
