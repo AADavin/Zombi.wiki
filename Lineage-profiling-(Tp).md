@@ -1,4 +1,4 @@
-### Tp Mode - Fine control of lineage number
+### Tp Mode - Lineage profiling
 
 `python3 Zombi.py Tp ./Parameters/SpeciesTreeParameters.tsv ./Output_folder`
 
