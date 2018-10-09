@@ -1,30 +1,55 @@
 
 ###  Gf - Full genome (Gf)
 
-This model accounts for both genes and intergenic regions, each of them with defined lengths. The most important with the basic mode (G) is how the extension of the event is selected. To better understand this, let us look at the figure below. Here we have an example of a genome with 5 genes and 5 intergenic regions. Their respective lengths are in the tables on the right. For the sake of clarity, you can see also a linear version of the genome.
+This model accounts for both genes and intergenic regions, each of them with defined lengths. In this model, the different events do not affect contiguous genes but segments. To better understand this, let us look at the figure below. Here we have an example of a genome with 5 genes and 5 intergenic regions. Their respective lengths are in the tables on the right. For the sake of clarity, you can see also a linear version of the genome.
 
 [gffigure1]: https://github.com/AADavin/Zombi/blob/master/Images/GfFigure1.png "Figure 1"
 ![alt text][gffigure1]
 
-Blablbalba
+We will use this genome to illustrate how events affect gene and intergene regions. But first of all, let us see how the legth of a segment affected by an event is determined. Zombi starts choosing randomly a position within the intergenes. Notice that the intergene region 4 (between D and E) has a length of 0 but it still could be chosen, since what is selected is the position between the "nucleotides" and not the nucleotides themselves. In the figure below, the position sampled is indicated by the black arrow.
 
-[GfC]: https://github.com/AADavin/Zombi/blob/master/Images/GfC.png "Translocations"
-![alt text][GfC]
+Second, a direction is chosen randomly (either left or right), and the extension of the event is obtained by sampling from a geometric distribution (more details on this at the end of this explanation). In a first attempt (see the table), the direction is "right" and the extension of the event is 6. 
+
+In this case, the end of the event ends within a gene, which is considered a failure. A new direction and a new extension is chosen randomly until the end of the event ends within an intergene region. In the example this takes place in the 4th attempt (by default, if after 50 trials there is no success, the event does not take place) 
+
+[GfExtension]: https://github.com/AADavin/Zombi/blob/master/Images/GfExtension.png "Extension"
+![alt text][GfExtension]
+
+Now let us see the different events, beggining with originations
 
 [GfO]: https://github.com/AADavin/Zombi/blob/master/Images/GfO.png "Originations"
 ![alt text][GfO]
 
+Originations of new genes take place in a position within intergenes, but they do not have a parameter extension. A new gene is inserted in an intergene region, that is cut in two.
+
+[GfC]: https://github.com/AADavin/Zombi/blob/master/Images/GfC.png "Translocations"
+![alt text][GfC]
+
+When a translocation takes place, the segment containing genes and intergenes is cut and inserted in a different position (outside the cut segment)
+
 [GfI]: https://github.com/AADavin/Zombi/blob/master/Images/GfI.png "Inversions"
 ![alt text][GfI]
+
+Inversion change the orientation of the genes affected
 
 [GfT]: https://github.com/AADavin/Zombi/blob/master/Images/GfT.png "Transfers"
 ![alt text][GfT]
 
+Transfer move genes between different genomes
+No replacement transfers are considered in this model
+
 [GfD]: https://github.com/AADavin/Zombi/blob/master/Images/GfD.png "Duplications"
 ![alt text][GfD]
 
+Duplication copy and paste the selected segment of the genome, right after the end of it.
+
 [GfL]: https://github.com/AADavin/Zombi/blob/master/Images/GfL.png "Losses"
 ![alt text][GfL]
+
+There are two types of losses, and the frequency at wich they occur can be establish by changing the parameter PSEUDOGENIZATION (between 0 and 1), that gives the probability that a loss event is also a pseudogenization event.
+
+If it is not, the affected region is removed completely from the genome. Otherwise, the genes affected become intergene regions.
+
 
 
 
