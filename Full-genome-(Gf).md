@@ -8,9 +8,23 @@ This model accounts for both genes and intergenic regions, each of them with def
 
 Blablbalba
 
-[gffigure2]: https://github.com/AADavin/Zombi/blob/master/Images/GfFigure2.png "Figure 2"
-![alt text][gffigure2]
+[GfC]: https://github.com/AADavin/Zombi/blob/master/Images/GfC.png "Translocations"
+![alt text][GfC]
 
+[GfO]: https://github.com/AADavin/Zombi/blob/master/Images/GfO.png "Originations"
+![alt text][GfO]
+
+[GfI]: https://github.com/AADavin/Zombi/blob/master/Images/GfI.png "Inversions"
+![alt text][GfI]
+
+[GfT]: https://github.com/AADavin/Zombi/blob/master/Images/GfT.png "Transfers"
+![alt text][GfT]
+
+[GfD]: https://github.com/AADavin/Zombi/blob/master/Images/GfD.png "Duplications"
+![alt text][GfD]
+
+[GfL]: https://github.com/AADavin/Zombi/blob/master/Images/GfL.png "Losses"
+![alt text][GfL]
 
 
 
