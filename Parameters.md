@@ -1,4 +1,4 @@
-The parameters are read from a .tsv file that it can be modified with any text editor. 
+The parameters are read from a .tsv file that can be modified with any text editor. 
 Some of the parameters accept variable values. Those parameters can be easily seen in the parameters file because they have values composed of a letter and some numbers. For instance:
 
 SPECIATION f:4 
