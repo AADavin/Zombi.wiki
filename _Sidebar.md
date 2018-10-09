@@ -1,6 +1,6 @@
 * [Home](https://github.com/AADavin/SimuLyon/wiki/Home/)
 * [**Generating Species Trees**](https://github.com/AADavin/SimuLyon/wiki/Generating-Species-Trees/)
-  * [Branch wise extinction and speciation rates (Tb)](https://github.com/AADavin/ZOMBI/wiki/Branch-wise-extinction-and-speciation-rates-(Tb))
+  * [Branch wise rates (Tb)](https://github.com/AADavin/ZOMBI/wiki/Branch-wise-rates-(Tb))
   * [Lineage profiling (Tp)](https://github.com/AADavin/ZOMBI/wiki/Lineage-profiling-(Tp))
   * [Input tree (Ti)](https://github.com/AADavin/ZOMBI/wiki/Input-tree-(Ti))
 * [**Generating Genomes**](https://github.com/AADavin/SimuLyon/wiki/Generating-Genomes/)
