@@ -1,4 +1,4 @@
-### Tb Mode - Branch-wise extinction and speciation rates
+### Tb Mode - Branch-wise rates
 
 `python3 Zombi.py Tb ./Parameters/SpeciesTreeParameters.tsv ./Output_folder`
 
