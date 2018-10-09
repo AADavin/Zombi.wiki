@@ -51,7 +51,12 @@ There are two types of losses, and the frequency at wich they occur can be estab
 If it is not, the affected region is removed completely from the genome. Otherwise, the genes affected become intergene regions.
 
 
+### Some details
 
+**Intergene lengths**
 
 The mean length of the intergene region is controlled by the parameter length INTERGENE_LENGTH. When the simulation starts, the genome is created with a number of genes equals to INITIAL_GENOME_SIZE. There is also an equal number of intergene regions. The size of each is determined by sampling from a Dirichlet distribution with k = INITIAL_GENOME_SIZE and multiplied by k * INTERGENE_LENGTH.
 
+**Parametrization of the extensions**
+
+The number is sampled from a geometric distribution with a parameter p equals to event_extension / ( intergene_length + gene_length)
