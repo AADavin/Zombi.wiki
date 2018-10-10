@@ -15,7 +15,7 @@ In this case, the end of the event ends within a gene, which is considered a fai
 [GfExtension]: https://github.com/AADavin/Zombi/blob/master/Images/GfExtension.png "Extension"
 ![alt text][GfExtension]
 
-Now let us see the different events, beggining with originations
+Now let us see the different events, beginning with originations
 
 [GfO]: https://github.com/AADavin/Zombi/blob/master/Images/GfO.png "Originations"
 ![alt text][GfO]
