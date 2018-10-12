@@ -1,7 +1,7 @@
 ## Basic Mode (G)
 
 
-To generate a genome it is first necessary to simulate a Species Tree using **Zombi**. If you want to use an user-given tree, please use first the Ti mode.
+To generate a genome it is first necessary to simulate a Species Tree using **Zombi**. If you want to use your own species tree, please refer to the Ti mode.
 
 To simulate genomes, Zombi starts with an ancestral genome at the origin of time, with a given number of genes. In the current version, all genes families present in this genome have a single copy.
 
