@@ -1,7 +1,7 @@
 * [Home](https://github.com/AADavin/SimuLyon/wiki/Home/)
 * [Parameters](https://github.com/AADavin/SimuLyon/wiki/Parameters)
-* [Sampling species](https://github.com/AADavin/SimuLyon/wiki/Sampling-species)
 * [**Generating Species Trees**](https://github.com/AADavin/SimuLyon/wiki/Generating-Species-Trees/)
+  * [Sampling species](https://github.com/AADavin/SimuLyon/wiki/Sampling-species)
   * [Branch wise rates (Tb)](https://github.com/AADavin/ZOMBI/wiki/Branch-wise-rates-(Tb))
   * [Lineage profiling (Tp)](https://github.com/AADavin/ZOMBI/wiki/Lineage-profiling-(Tp))
   * [Input tree (Ti)](https://github.com/AADavin/ZOMBI/wiki/Input-tree-(Ti))
