@@ -1,8 +1,8 @@
 ## Introduction
 
-Zombi is a flexible platform of genome evolution written in Python 3.6 that can be used to generate species trees, genomes, gene trees or sequences.
+Zombi is a flexible platform of genome evolution written in Python 3.6 that can be used to generate species trees, genomes and sequences.
 
-## The three main modes
+## The three main basic modes
 
 There are **three main modes** to run **Zombi**: **T** (species Tree), **G** (Genomes) and  **S** (Sequences) 
 
@@ -15,4 +15,10 @@ computing **sequences** requires having computed previously **genomes** with the
 * [Generating Genomes (G)](https://github.com/AADavin/ZOMBI/wiki/Generating-Genomes)
 
 * [Generating a Sequences (S)](https://github.com/AADavin/ZOMBI/wiki/Generating-Sequences)
+
+Besides these three main modes, there are other 7 advanced modes that you can use to obtain species tree, genomes and sequences using different evolutionary models. Here you can see a table summarizing all the currently existing modes in Zombi:
+
+![](https://github.com/AADavin/ZOMBI/blob/master/Images/ZombiModes.png)
+
+
 
