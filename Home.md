@@ -4,7 +4,7 @@ Zombi is a flexible platform of genome evolution written in Python 3.6 that can 
 
 ## The three main basic modes
 
-There are **three main modes** to run **Zombi**: **T** (species Tree), **G** (Genomes) and  **S** (Sequences) 
+There are **three main basic modes** to run **Zombi**: **T** (species Tree), **G** (Genomes) and  **S** (Sequences) 
 
 You must run the computations in sequential order. This means that:
 Computing **genomes** requires having computed previously a species tree computed with the T mode and 
