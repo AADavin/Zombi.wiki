@@ -4,7 +4,7 @@ With this method, it is possible to simulate an alignment (nucleotides, proteins
 
 ![](https://github.com/AADavin/ZOMBI/blob/master/Images/SMode.png&s=200)
 
-<img src="https://github.com/AADavin/ZOMBI/blob/master/Images/SMode.png" width="148">
+<img src="https://github.com/AADavin/ZOMBI/blob/master/Images/SMode.png" width="408">
 
 
 ## Output
