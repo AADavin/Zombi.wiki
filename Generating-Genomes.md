@@ -50,7 +50,7 @@ There are two other events that do not depend intrinsically on genomes but in th
 
 An example of how genomes evolve can be seen in the next figure:
 
-[genomeevolution]: https://github.com/AADavin/Zombi/blob/master/Images/GenomeEvolution.png "GenomeEvolution"
+[genomeevolution]: https://github.com/AADavin/Zombi/blob/master/Images/GMode.png "GenomeEvolution"
 ![alt text][genomeevolution]
 
 In this figure, we can see the Initial genome (IG), the Root genome (R), the ancestral genomes (one for each inner node of the Species Tree) and the genomes in the surviving leaves. Different events modify the genome composition. The genes affected are represented next to the letter indicating the event. For example, there is a loss event in the branch leading to n4 affecting the blue gene. The transfer event takes place between the branch n8 (that goes extinct) and the branch n6 and affects the green gene. The inversion event affects a region of the genome (genes green, blue and purple).
