@@ -4,15 +4,20 @@
 
 `python3 Zombi.py T ./Parameters/SpeciesTreeParameters.tsv ./Output_folder`
 
+
 ![](https://github.com/AADavin/ZOMBI/blob/master/Images/TMode.png)
+
+
+Once the Complete Species Tree is computed (CST), the extinct lineages are pruned so that the user can have the Extant Species Tree (EST). In real life, 99% of times we are interested in the EST, simply because the CST is mostly lost. However, if transfer events or introgressions have taken place along the branches of the trees, fragments of genomes from extinct lineages can have played a role in the evolution of the lineages present in the EST.
+
 
 ## Output
 
-**CompleteTree.nwk** The complete species tree including the dead lineages, in newick format
+**CompleteTree.nwk** The CST including the dead lineages, in newick format
 
-**ExtantTree.nwk** The surviving species tree, in newick format
+**ExtantTree.nwk** The EST, in newick format
 
-**Events.tsv**: Events (speciation and extinction) taking place in the species tree
+**Events.tsv**: Events (speciation and extinction) taking place in the species tree, along with the time they occur
 
 ## Parameters 
 
@@ -41,11 +46,4 @@ If the run attains this number of lineage the simulation is killed ant the progr
 
 Rates of evolution for the different events
 
-**TURNOVER**
-
-Specific for Tp mode, it controls the rate at which new species appear and disappear at the equilibrium. Each time a turnover takes place, two random lineages are chosen. One goes extinct and the other speciates.
-
-**LINEAGE_PROFILE**
-
-Specific for Tp mode, refer to the section above to understand
 
