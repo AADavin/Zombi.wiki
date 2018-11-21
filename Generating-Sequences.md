@@ -4,6 +4,9 @@ With this method, it is possible to simulate an alignment (nucleotides, proteins
 
 ![](https://github.com/AADavin/ZOMBI/blob/master/Images/SMode.png&s=200)
 
+<img src="https://github.com/AADavin/ZOMBI/blob/master/Images/SMode.png" width="148">
+
+
 ## Output
 
 *Sequences*: A folder with two fasta file per gene of the species tree.
