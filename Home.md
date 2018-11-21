@@ -6,6 +6,8 @@ Zombi is a flexible platform of genome evolution written in Python 3.6 that can 
 
 There are **three main basic modes** to run **Zombi**: **T** (species Tree), **G** (Genomes) and  **S** (Sequences) 
 
+![](https://github.com/AADavin/ZOMBI/blob/master/Images/ZombiGraphicAbstract.png)
+
 You must run the computations in sequential order. This means that:
 Computing **genomes** requires having computed previously a species tree computed with the T mode and 
 computing **sequences** requires having computed previously **genomes** with the G mode.
@@ -15,8 +17,6 @@ computing **sequences** requires having computed previously **genomes** with the
 * [Generating Genomes (G)](https://github.com/AADavin/ZOMBI/wiki/Generating-Genomes)
 
 * [Generating a Sequences (S)](https://github.com/AADavin/ZOMBI/wiki/Generating-Sequences)
-
-![](https://github.com/AADavin/ZOMBI/blob/master/Images/ZombiGraphicAbstract.png)
 
 Besides these three main modes, there are other 7 advanced modes that you can use to obtain species tree, genomes and sequences using different evolutionary models. Here you can see a table summarizing all the currently existing modes in Zombi:
 
