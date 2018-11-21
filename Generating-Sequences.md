@@ -2,7 +2,7 @@
 
 With this method, it is possible to simulate an alignment (nucleotides, proteins or codons) for each gene that evolve inside the species tree. Sequences are simulated along the branches of the species tree, considering that the branch-length of the gene trees output by the G mode is measured in units of time. 
 
-![](https://github.com/AADavin/ZOMBI/blob/master/Images/SMode.png)
+![](https://github.com/AADavin/ZOMBI/blob/master/Images/SMode.png | width=200)
 
 ## Output
 
