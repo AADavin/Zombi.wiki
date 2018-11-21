@@ -4,6 +4,8 @@
 
 `python3 Zombi.py T ./Parameters/SpeciesTreeParameters.tsv ./Output_folder`
 
+![](https://github.com/AADavin/ZOMBI/blob/master/Images/TMode.png)
+
 ## Output
 
 **CompleteTree.nwk** The complete species tree including the dead lineages, in newick format
