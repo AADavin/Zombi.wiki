@@ -1,12 +1,12 @@
 ###  Gu - User control of genome rates
 
-This mode allows the user to fine control the genome rates. Three additional files are needed.  Watch out, if you try to run the Gu mode before having generated these files, an error message will appear. The files are:
+This mode allows the user to fine control the genome rates. Three additional files are needed. The files are:
 
 * Transfer_rates.tsv
 * Event_rates.tsv
 * Extension_rates.tsv
 
-The files can be generated with the help of the script RateCustomizer. To launch it, just type:
+Watch out, if you try to run the **Gu** mode before having generated these files, an error message will appear. The files can be generated with the help of the script RateCustomizer. To launch it, just type:
 
 `python RateCustomizer.py G ./Parameters/GenomeParameters.tsv ExperimentFolder`
 
