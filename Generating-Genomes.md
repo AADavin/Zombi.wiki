@@ -53,7 +53,7 @@ An example of how genomes evolve can be seen in the next figure:
 [genomeevolution]: https://github.com/AADavin/Zombi/blob/master/Images/GMode.png "GenomeEvolution"
 ![alt text][genomeevolution]
 
-In this figure, we can see the Initial genome (IG), the Root genome (R), the ancestral genomes (one for each inner node of the Species Tree) and the genomes in the surviving leaves. Different events modify the genome composition. The genes affected are represented next to the letter indicating the event. For example, there is a loss event in the branch leading to n4 affecting the blue gene. The transfer event takes place between the branch n8 (that goes extinct) and the branch n6 and affects the green gene. The inversion event affects a region of the genome (genes green, blue and purple).
+In this figure, we can see the Initial genome (IG), the Root genome (R), the ancestral genomes (one for each inner node of the Species Tree) and the genomes in the surviving leaves. Different events modify the genome composition. The genes affected are represented next to the letter indicating the event. For example, there is a loss event in the branch leading to n6 affecting the green gene. 
 
 *Some advances details regarding the genes identifiers: You might want to skip this part if you are reading this for the first time*
 
@@ -73,7 +73,7 @@ events taking place in that gene family. There are 3 fields.
 *  **2. Event**: The type of event that takes place in a given time (S, E, D, T, L, I, C, O and F. F stands for Final, meaning that the gene arrived *alive* till the end of the run)
 *  **3. Nodes**: Some more information about the kind of event:
 
- **S, D and T**: 6 fields separated by semicolons. This can be better understood looking at the picture:
+ **S, D and T**: 6 fields separated by semicolons. This can be better understood by looking at the picture:
 
 [nodescode]: https://github.com/AADavin/Zombi/blob/master/Images/NodesCode.png "Nodes codes"
 ![alt text][nodescode]
@@ -85,7 +85,7 @@ events taking place in that gene family. There are 3 fields.
  There are two types of trees:
  
  * **_completetree.nwk**: A tree showing the complete evolution of that gene family
- * **_prunedtree.nwk**: A tree in which the genes that have not survived till the present time have been removed. **Normally you want to use this tree!**
+ * **_prunedtree.nwk**: A tree in which the genes that have not survived until the present time have been removed. **Normally you want to use this tree!**
 
 It is also possible to output the reconciled trees in the format [RecPhyloXML](http://phylariane.univ-lyon1.fr/recphyloxml/) 
 
@@ -99,9 +99,9 @@ The second difference is that the node of the nodes affected is given by:
 
 GeneFamily_GeneIdentifier
 
-So for example, if we go to the file n2_branchevents and we find the event L affecting at 4_3, means that the gene whose identifier is 3 belonging to the family 4 was lost in that branch in time given by the first column
+So for example, if we go to the file n2_branchevents and we find the event L affecting at 4_3, means that the gene whose identifier is 3 belonging to the family 4 was lost in that branch in the time given by the first column
 
-Please also notice that in the case of events that affect to several genes, this will be reflected in the first column (several events taking place at the same unit of time)
+Please also notice that in the case of events that affect several genes, this will be reflected in the first column (several events taking place at the same unit of time)
   
    **Profiles**: (Not output by default) Here there is a file called Profiles.tsv that contains the node of the species tree in the columns and the gene families in the rows.
  The entries give the number of copies that each gene family has for each node of the species tree.
@@ -143,4 +143,4 @@ The minimal size for a given genome. Smaller genomes will not be affected by los
 
 **RECONCILED_TREES**
 
-0 or 1, indicating whether outputting the reconciled trees in format [RecPhyloXML](http://phylariane.univ-lyon1.fr/recphyloxml/) or not
+0 or 1, indicating whether outputting the reconciled trees in the format [RecPhyloXML](http://phylariane.univ-lyon1.fr/recphyloxml/) or not
