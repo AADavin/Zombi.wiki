@@ -1,6 +1,6 @@
 ###  Gu - User control of genome rates
 
-This mode allows the user to fine control the genome rates. Three additional files are needed
+This mode allows the user to fine control the genome rates. Three additional files are needed.  Watch out, if you try to run the Gu mode before having generated these files, an error message will appear. The files are:
 
 * Transfer_rates.tsv
 * Event_rates.tsv
@@ -10,7 +10,9 @@ The files can be generated with the help of the script RateCustomizer. To launch
 
 `python RateCustomizer.py G ./Parameters/GenomeParameters.tsv ExperimentFolder`
 
-The tree files will be created in the folder ExperimentFolder/G/Rates. You can modify those files to select the rates per branch for each kind of event:
+The tree files will be created in the folder ExperimentFolder/CustomRates. You need to modify those files to select the rates per branch for each kind of event before launching the Gu mode by using the command:
+
+`python3 Zombi.py Gu ./Parameters/GenomeParameters.tsv ./Output_folder`
 
 **Transfer_rates.tsv**
 
@@ -23,9 +25,3 @@ Each line corresponds to a node of the species tree. The different column corres
 * Extension_rates.tsv
 
 Similar to the previous file, but with the values for the extension parameters
-
-To launch this mode, then simply write
-
-`python Zombi Gu GenomeParametersFile.tsv ExperimentFolder`
-
-The rates will be read from the files just generated. Watch out, if you try to run the Gu mode before having generated those files, an error message will appear
