@@ -3,7 +3,7 @@ Some of the parameters accept variable values. Those parameters can be easily se
 
 SPECIATION f:4 
 
-EXTINCTION n:2,0.5
+EXTINCTION n:2;0.5
 
 The letter before the colon indicates the type of distribution (f fixed, u uniform, n normal, l lognormal)
 
