@@ -11,6 +11,6 @@ EXTINCTION u:0.2;1
 
 ## Output
 
-Besides the file of the basic mode T
+Besides the files of the basic mode T
 
 **Rates.tsv** Containing the specific speciation and extinction rates for each branch
