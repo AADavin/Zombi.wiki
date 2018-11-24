@@ -19,7 +19,13 @@ Once the Complete Species Tree is computed (CST), the extinct lineages are prune
 
 **Events.tsv**: Events (speciation and extinction) taking place in the species tree, along with the time they occur
 
+**CollapsedNodes.tsv**: The second column gives the nodes of the CST that have been collapsed to create the resulting node in the EST, in the first column. You will rarely use this
+
 ## Parameters 
+
+**SPECIATION, EXTINCTION**
+
+Rates of evolution for the different events
 
 **STOPPING_RULE**
 
@@ -42,8 +48,8 @@ When using with the stopping rule 0, if the alive lineages in the tree are <= MI
 
 If the run attains this number of lineage the simulation is killed ant the program will start again
 
-**SPECIATION, EXTINCTION**
+**VERBOSE**
 
-Rates of evolution for the different events
+0 not to print the progress, 1 to do it
 
 
