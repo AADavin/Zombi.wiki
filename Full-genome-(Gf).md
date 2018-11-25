@@ -59,8 +59,8 @@ Besides the files of the basic mode G, it will also output the Genes and the int
 
 **INTERGENE_LENGTHS**
 
-The mean length of the intergene region is controlled by the parameter length INTERGENE_LENGTH. When the simulation starts, the genome is created with a number of genes equals to INITIAL_GENOME_SIZE. There is also an equal number of intergene regions. The size of each is determined by sampling from a Dirichlet distribution with k = INITIAL_GENOME_SIZE and multiplied by k * INTERGENE_LENGTH.
+The mean length of the intergene region is controlled by the parameter length INTERGENE_LENGTH. When the simulation starts, the genome is created with a number of genes equals to INITIAL_GENOME_SIZE. There is also an equal number of intergene regions. The size of each is determined by sampling from a flat Dirichlet distribution with k = INITIAL_GENOME_SIZE and multiplied by k * INTERGENE_LENGTH. 
 
 ## Parametrization of the extensions
 
-The number is sampled from a geometric distribution with a parameter p equals to event_extension / ( intergene_length + gene_length)
+The number is sampled from a geometric distribution with a parameter p equals to event_extension / ( intergene_length + mean(gene_length)). 
