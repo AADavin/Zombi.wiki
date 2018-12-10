@@ -19,6 +19,7 @@ If you launch again the script, you will create a new SAMPLE folder
 Let us say that we want to create a dataset with 100 species and their genomes, and then sample only 15 species. We would first compute T and G:
 
 `python Zombi T SpeciesTreeParameters.tsv TestFolder`
+
 `python Zombi G GenomeParameters.tsv TestFolder`
 
 And then we simply run:
