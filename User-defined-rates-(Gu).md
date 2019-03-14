@@ -22,6 +22,6 @@ The first column corresponds to the donor, the second column corresponds to the 
 
 Each line corresponds to a node of the species tree. The different column correspond to the branch-wise rates for the different events
 
-* Extension_rates.tsv
+**Extension_rates.tsv**
 
 Similar to the previous file, but with the values for the extension parameters
