@@ -14,9 +14,26 @@ Estimation of Speciation and Extinction rates ->
 
 **Genome level**
 
-Estimation of Duplication, Loss and Transfer rate -> ALE
+Estimation of Duplication, Loss and Transfer rate -> ALE can be used to estimate the rates of these events. However, bear in mind that the units of **ALE** and **Zombi** differ: ALE estimates gene family-wise rates, while Zombi uses genome-wise rate. A broad approximation between the two can be obtained by multiplying the mean ALE-inferred rate computed over N families by the number of families in the simulated genome.
+
+Estimation of Inversion rates-> 
+
+Estimation of Transposition rates ->
+
+Estimation of Origination rates-> The software Count
 
 **Sequence level**
+
+Use of the Scaling parameter ->
+
+
+Want to discuss more on this? Do not hesitate to send me an email:
+
+
+
+
+
+
 
 
 
