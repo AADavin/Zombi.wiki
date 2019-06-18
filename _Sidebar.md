@@ -11,6 +11,6 @@
   * [User-defined rates (Su)](https://github.com/AADavin/ZOMBI/wiki/User-defined-rates-(Su))
   * [Full genome (Sf)](https://github.com/AADavin/SimuLyon/wiki/Full-genome-(Sf))
 * [Sampling species](https://github.com/AADavin/SimuLyon/wiki/Sampling-species)
-*[**Examples**]
+* [Examples]
   * [Example 1. Testing Molecular Clock](https://github.com/AADavin/ZOMBI/wiki/Example-1:-Generating-data-to-test-Molecular-Clocks-inference)
   * [Example 2. Testing Molecular Clock](https://github.com/AADavin/ZOMBI/wiki/Example-1:-Generating-data-to-test-Molecular-Clocks-inference)
