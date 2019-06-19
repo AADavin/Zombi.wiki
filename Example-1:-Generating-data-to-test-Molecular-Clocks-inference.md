@@ -1,6 +1,6 @@
 # UNDER CONSTRUCTION
 
-In this example, we show how **Zombi** can be used to generate data to test the reliability of Molecular Clock analyses. You can use the parameters files found in the folder Examples/Example1
+In this example, we show how **Zombi** can be used to generate data to test the reliability of Molecular Clock analyses. You can use the parameters files found in the folder Examples/Example1.
 
 ## Simulating the Species Tree
 
@@ -39,7 +39,7 @@ The file 1_prunedtree.nwk contains the same tree but the extant lineages have be
 
 ## Simulating the Sequence
 
-Finally, we want to simulate the sequence evolving under the gene tree. We will use a protein sequence
+Finally, we want to simulate the sequence evolving under the gene tree. We will simulate protein sequences
 
 The most important parameter we want to study is the SCALING parameter. By default is 1. Since our gene total branch length from the Initial Genome (the starting point of the stem) to the leaves is 100, this means that, on average, each position in the sequence will have 100 substitutions.
 
@@ -49,9 +49,9 @@ Let us say that we want to have a tree with a total branch length of 0.2
 
 We will set the SCALING to 0.2 / 100 = 0.002
 
-In the file Example1/SequenceParameters.tsv the SCALING parameter is already set to that value. I also changed the default WAG to LG, and the default 100 length to 500.
+In the file Example1/SequenceParameters.tsv the SCALING parameter is already set to that value. I also changed the default WAG to LG, and the default length to 500.
 
-But we want to make things harder for the Molecular Clock. What happens if, for example, the gene is evolving way quicker in the branches leading to one of the subtending clades? Let us say that one the clades is evolving 10 times as
+We could run now the Sequence basic mode (S), but this will make things too easy. Instead, let us use the advanced mode Su. To use this mode, you need first to run the script RateCustomizer
 
 `python RateCustomizer.py S Examples/Example1/SequenceParameters.tsv MCtest/`
 
@@ -59,10 +59,27 @@ This creates a new folder. We go to
 
 /MCTest/CustomRates
 
-And we open the file (just to see) GT_Subsitution_rates
+And we open the file (just to have a look) GT_Subsitution_rates
 
-We see the only gene family present in our experiment and a scaling parameter specific for that family. We leave it this way. We could control for different families evolving at different paaces
+We see the only gene family present in our experiment and a scaling parameter specific for that family. We leave it the way it is. We could control for different families evolving at different paces by changing the substitution rate multiplier value
 
+Then, we open the file ST_Subsitution_rates
+
+In this file, we have a complete list of all the branches of the Species Tree along with a multiplier that was generated randomly. What does this mean? It means that the effective substitution rate taking place along a given branch of the species tree is modified according to this value
+
+For example:
+
+The branch n47 has a length of 34.943. Due to the scaling, the would expect that in that branch of the Species Tree, the gene family accumulates ~0.07 substitutions per site. However, in the file ST_Substitution_rates we see that the branch n47 has an associated rate multiplier of 0.34, making the effective substitution rate in that branch ~0.02 (34.943 * 0.002 * 0.34).
+
+With a bit of scripting (or patience, opening the file in a text editor), you can change the values here and try very different multipliers. You could try for example to use very large substitution rate multipliers to certain specific branches of the Species Tree and see if this misleads the analysis.
+
+In our case, we are going to change the rate substitution multipliers of some branches at the bottom of the tree. We set the branches n1, n4, n8, n10, n12 and n18 to 10. 
+
+Finally, time to simulate the sequences using:
+
+`python ../ZOMBI/Zombi.py Su SequenceParameters.tsv MCtest/`
+
+Please notice that the mode to use is Su and not S! Otherwise, Zombi will ignore the custom rates that we just created
 
 
 To test that you can 
