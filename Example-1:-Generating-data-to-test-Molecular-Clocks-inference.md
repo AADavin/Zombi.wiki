@@ -98,7 +98,9 @@ Then, I launch PhyloBayes. I use the UGAM model, and I will say that I have a ra
 
 I leave it running for a while...
 
-And then I check the tra
+And then I check the trace
+
+readdiv -x 1000 20 chain1
 
 ### Comparing Real dates with Inferred dates
 
@@ -115,9 +117,8 @@ We write that constraint in a file and now we launch PhyloBayes with the command
 
 `pb -ugam -rp 100 30 -d Aln.phy -T MyTree.nwk -cal Calib.txt chain_calib1`
 
-
-
 ## Where to go from here?
 
 This tutorial was only a Toy example of the analyses that can be performed with Zombi. A more thorough study of Molecular Clock would imply generating different datasets, using a different range of parameters and a more clear definition of the goal. Zombi makes these sort of analyses very easy and I hope that the scientific community can benefit from it.
+
 
