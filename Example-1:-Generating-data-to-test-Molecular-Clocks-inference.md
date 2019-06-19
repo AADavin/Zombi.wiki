@@ -19,7 +19,7 @@ You can see that many lineages do not make until the present time
 
 Another thing to notice is that the total branch length of this tree from the root to the leaves is < 100. Why is it? The reason is that part of the simulation takes place before the first speciation event (and SeaView does not recognize the branch length that comes before the root). If you want to get the total age of this tree from the leaves to the roots, we can inspect the file Events.tsv. There we see that the first speciation event occurs at 7.93. The total age of the Crown group in this example is then 100 - 7.93 = 92.07
 
-## Simulating the (a very simple) Genome
+## Simulating the (very simple) Genome
 
 Then, we will simulate some sequences evolving along the tree. We want to use good markers of the Species Tree. For that reason, we are going to simulate a genome in which no events are taking place. We will simulate a single gene tree reproducing the same topology of the Species Tree
 
@@ -39,20 +39,38 @@ The file 1_prunedtree.nwk contains the same tree but the extant lineages have be
 
 ## Simulating the Sequence
 
-Finally, we want to simulate the sequence evolving under the gene tree. But we want to make things harder for the Molecular Clock. What happens if, for example, the gene is evolving way quicker in the branches leading to one of the subtending clades?
+Finally, we want to simulate the sequence evolving under the gene tree. We will use a protein sequence
+
+The most important parameter we want to study is the SCALING parameter. By default is 1. Since our gene total branch length from the Initial Genome (the starting point of the stem) to the leaves is 100, this means that, on average, each position in the sequence will have 100 substitutions.
+
+This is clearly too high (if this were a real example with this substitution rate, we couldn't even group those sequences as homologous in the first place). For this reason, we change the scaling parameter to something reasonable (to see what is reasonable, check the "Using realistic estimates" section of this wiki).
+
+Let us say that we want to have a tree with a total branch length of 0.2
+
+We will set the SCALING to 0.2 / 100 = 0.002
+
+In the file Example1/SequenceParameters.tsv the SCALING parameter is already set to that value. I also changed the default WAG to LG, and the default 100 length to 500.
+
+But we want to make things harder for the Molecular Clock. What happens if, for example, the gene is evolving way quicker in the branches leading to one of the subtending clades? Let us say that one the clades is evolving 10 times as
+
+`python RateCustomizer.py S Examples/Example1/SequenceParameters.tsv MCtest/`
+
+This creates a new folder. We go to 
+
+/MCTest/CustomRates
+
+And we open the file (just to see) GT_Subsitution_rates
+
+We see the only gene family present in our experiment and a scaling parameter specific for that family. We leave it this way. We could control for different families evolving at different paaces
+
+
 
 To test that you can 
 
+## Bonus. Testing the Molecular Clock
+
+Now you might need a bit of scripting to setup a very good comparison. I tested 
 
 
 
 
-
-
-
-
-
-
-
-
-UNDER CONSTRUCTION
