@@ -10,7 +10,15 @@ Here we give you some references to the literature and give you some hints.
 
 **Species level**
 
-Estimation of Speciation and Extinction rates -> 
+Estimation of Speciation and Extinction rates. For a very detailed discussion of the problems, methods and different existing approach in the field please check:
+
+[Estimating Speciation and Extinction Rates for Phylogenies of Higher Taxa](https://academic.oup.com/sysbio/article/62/2/220/1668573)
+
+Besides serving as a very good introduction to the field, the paper provides several estimates of real datasets.
+
+You can also check this:
+
+[Phylogenetic estimates of speciation and extinction rates for testing ecological and evolutionary hypotheses](https://www.cell.com/action/showPdf?pii=S0169-5347%2813%2900230-9)
 
 **Genome level**
 
