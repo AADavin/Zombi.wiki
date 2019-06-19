@@ -82,12 +82,24 @@ Finally, time to simulate the sequences using:
 Please notice that the mode to use is Su and not S! Otherwise, Zombi will ignore the custom rates that we just created
 
 
-To test that you can 
+## Bonus. Testing the Molecular Clock.
 
-## Bonus. Testing the Molecular Clock
+Now it is time to test Molecular Clock analysis. I will use PhyloBayes because it is the software I a most familiar with. Check PhyloBayes
 
-Now you might need a bit of scripting to setup a very good comparison. I tested 
+I created a folder where I put the alignment (that I converted to Phylip format to make it compatible with PhyloBayes, using SeaView) and the Extant Tree. To clarify, the alignment is the file 1_pruned.fasta, containing the sequence of the extant clades exclusively. 
+
+Before running the analysis I had to perform some routinary and boring bioinformatic tricks to make the things run. First one was making the names in the alignment be the same that the names that we have in the species tree (I did this using some magic Vim, removing the characters that go after the underscore). Second, I had to remove the inner nodes of the Extant Tree, otherwise, PhyloBayes does not accept the tree (I wrote a script to do this)
+
+Then, I launch PhyloBayes. I use the UGAM model, and I will say that I have a rather good idea of where the root of my tree is. I set a prior for the root of 100, 30. I used the CAT model with the Poisson exchangeabilities, but I could have used LG too (if you are still reading you probably now what I am talking about!). The command in PhyloBayes looks like:
+
+`pb -ugam -rp 100 30 -d Aln.phy -T MyTree.nwk chain1`
 
 
+ 
+
+
+## Where to go from here?
+
+Zombi makes extremely easy testing very diverse evolutionary hypothesis
 
 
