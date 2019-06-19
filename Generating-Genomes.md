@@ -72,7 +72,7 @@ genome composition.
 events taking place in that gene family. There are 3 fields.  
 
  * **1. Time**: The time at which the event takes place
-*  **2. Event**: The type of event that takes place in a given time (S, E, D, T, L, I, C, O and F. F stands for Final, meaning that the gene arrived *alive* till the end of the run)
+*  **2. Event**: The type of event that takes place in a given time (S, E, D, T, L, I, P, O and F. F stands for Final, meaning that the gene arrived *alive* till the end of the run)
 *  **3. Nodes**: Some more information about the kind of event:
 
  **S, D and T**: 6 fields separated by semicolons. This can be better understood by looking at the picture:
