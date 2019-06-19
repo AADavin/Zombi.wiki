@@ -2,6 +2,8 @@
 
 In this example, we show how **Zombi** can be used to generate data to test the reliability of Molecular Clock analyses. You can use the parameters files found in the folder Examples/Example1.
 
+The goal is simulating some data that allows us to test the efficacity of Molecular Clocks to predict the real speciation dates of a dataset. We will generate some sequences that violate the molecular clock assumption of constant substitution rate. We will see the impact also of adding a calibration point
+
 ## Simulating the Species Tree
 
 To begin, let us compute a Species Tree using
@@ -94,12 +96,14 @@ Then, I launch PhyloBayes. I use the UGAM model, and I will say that I have a ra
 
 `pb -ugam -rp 100 30 -d Aln.phy -T MyTree.nwk chain1`
 
+### Comparing Real dates with Inferred dates
 
- 
 
+### Adding a calibration
+
+What happens if we add a calibration? For that, I am going to assume that there is a fossil for the species n130. In our tree, the species n130 lives from time 53.58 and goes extinct without descendants at time 76.85  (you can see that very easily in the file T/Events.tsv).
 
 ## Where to go from here?
 
-Zombi makes extremely easy testing very diverse evolutionary hypothesis
-
+This tutorial was only a Toy example of the analyses that can be performed with Zombi. A more thorough study of Molecular Clock would imply generating different datasets, using a different range of parameters and a more clear definition of the goal. Zombi makes these sort of analyses very easy and I hope that the scientific community can benefit from it.
 
