@@ -13,5 +13,5 @@
 * [Sampling species](https://github.com/AADavin/SimuLyon/wiki/Sampling-species)
 * [Examples]
   * [Example 1. Testing Molecular Clock](https://github.com/AADavin/ZOMBI/wiki/Example-1:-Generating-data-to-test-Molecular-Clocks-inference)
-  * [Example 2. Testing Molecular Clock](https://github.com/AADavin/ZOMBI/wiki/Example-1:-Generating-data-to-test-Molecular-Clocks-inference)
+  * [Example 2. Testing Gene Order inference](https://github.com/AADavin/ZOMBI/wiki/Reconstructing-the-Gene-Order)
 * Using realistic rates
