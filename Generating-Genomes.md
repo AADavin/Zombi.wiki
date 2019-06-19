@@ -28,7 +28,7 @@ Genomes evolve undergoing a series of events:
 * **D:** **Duplications**. A segment of the genome is duplicated. The new copy is inserted next to the old one
 * **L:** **Losses**. A segment of the genome is lost
 * **T:** **Transfers**. A segment of the genome is transferred to a contemporary species. The segment is inserted in a random position. Transfers can be replacement transfers 
-* **C:** **Translocations**. A segment of the genome changes its position within the genome
+* **P:** **Transpositions**. A segment of the genome changes its position within the genome
 * **I:** **Inversions**. A segment of the genome inverts its position
 * **O:** **Originations**. A new gene family appears and it is inserted in a random position
 
@@ -61,7 +61,7 @@ In this figure, we can see the Initial genome (IG), the Root genome (R), the anc
 
 Events that introduce nodes in the topology of the gene tree, change the identifier of the gene.
 For example, let us say that in the root we have a gene whose identifier is 1. If the genome where the gene undergoes a speciation, the two branches will inherit: one a gene whose identifier is 2 and the other one 3. A duplication will change also the identifiers of the duplicated genes. When a gene has been transferred, it changes the identifier of the gene remaining in the genome and in the recipient genome.
-This way is easy to track the events that have given rise to different tree topologies. Inversions and translocations do not introduce changes in the tree topology and for that reason, they do not change the identifier of the affected genes.
+This way is easy to track the events that have given rise to different tree topologies. Inversions and transpositions do not introduce changes in the tree topology and for that reason, they do not change the identifier of the affected genes.
 
 ## Output
 
@@ -110,11 +110,11 @@ Please also notice that in the case of events that affect several genes, this wi
  
 ## Parameters
 
-**DUPLICATION, TRANSFER, LOSS, INVERSION, TRANSLOCATION, ORIGINATION**
+**DUPLICATION, TRANSFER, LOSS, INVERSION, TRANSPOSITION, ORIGINATION**
 
 The value for each type of event. 
 
-**DUPLICATION_EXTENSION, TRANSFER_EXTENSION, LOSS_EXTENSION, INVERSION_EXTENSION, TRANSLOCATION_EXTENSION**
+**DUPLICATION_EXTENSION, TRANSFER_EXTENSION, LOSS_EXTENSION, INVERSION_EXTENSION, TRANSPOSITION_EXTENSION**
 
 The value of the p parameter of a geometric distribution that determines the extension of the genome (measured in number of genes) 
 affected by an event
