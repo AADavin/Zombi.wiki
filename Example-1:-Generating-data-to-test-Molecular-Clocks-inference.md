@@ -86,7 +86,7 @@ Please notice that the mode to use is Su and not S! Otherwise, Zombi will ignore
 
 ## Bonus. Testing the Molecular Clock.
 
-Now it is time to test Molecular Clock analysis. I will use PhyloBayes because it is the software I a most familiar with. Check PhyloBayes
+Now it is time to test Molecular Clock analysis. I will use PhyloBayes because it is the software I a most familiar with. Check [PhyloBayes](http://www.atgc-montpellier.fr/phylobayes/)
 
 I created a folder where I put the alignment (that I converted to Phylip format to make it compatible with PhyloBayes, using SeaView) and the Extant Tree. To clarify, the alignment is the file 1_pruned.fasta, containing the sequence of the extant clades exclusively. 
 
@@ -96,12 +96,26 @@ Then, I launch PhyloBayes. I use the UGAM model, and I will say that I have a ra
 
 `pb -ugam -rp 100 30 -d Aln.phy -T MyTree.nwk chain1`
 
+I leave it running for a while...
+
+And then I check the tra
+
 ### Comparing Real dates with Inferred dates
 
 
 ### Adding a calibration
 
 What happens if we add a calibration? For that, I am going to assume that there is a fossil for the species n130. In our tree, the species n130 lives from time 53.58 and goes extinct without descendants at time 76.85  (you can see that very easily in the file T/Events.tsv).
+
+Let us say that this species leaves a fossil exactly halfway through its existence (65.215). We retrieve that fossil at the present time and we are able to date it (using radioactive decay or any other absolute dating technique). We see that the fossil is 100 - 65.215 = 34.785 years old (or any other unit of time you find useful! Say million of years for instance!)
+
+If we are able to place the fossil in the phylogeny, we will see that the branching point of the fossil in the extant phylogeny is the lineage n22. We can say then, that the minimum constraint for the age of that node is 34.785
+
+We write that constraint in a file and now we launch PhyloBayes with the command:
+
+`pb -ugam -rp 100 30 -d Aln.phy -T MyTree.nwk -cal Calib.txt chain_calib1`
+
+
 
 ## Where to go from here?
 
