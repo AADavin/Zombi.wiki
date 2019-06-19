@@ -1,3 +1,5 @@
+# UNDER CONSTRUCTION
+
 Zombi is a model with many different parameters and one can easily wonder what rates can be sensible to use for the different types of events.
 
 This problem, however, does not have an easy answer. The literature in this area is very rich since **Zombi** models processes that go from the extinction and appearance of new species to the substitution in the DNA. So far, there is no single piece of software that can be used to estimate all rates at once. Besides, the parameters can change widely depending on what we are trying to simulate: we do not expect the same Lateral Gene Transfer rate in bacteria than in mammals, for example.
