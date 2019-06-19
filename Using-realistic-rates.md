@@ -4,7 +4,7 @@ This problem, however, does not have an easy answer. The literature in this area
 
  However, most of the times you use **Zombi**, you will most likely focus on a specific phylogenetic aspect and you only have to deal with the most relevant rates in your study.
 
-For example, in the[Example 1](https://github.com/AADavin/ZOMBI/wiki/Example-1:-Generating-data-to-test-Molecular-Clocks-inference), we want to simulate a dataset that can be used as a benchmark for molecular clock studies. In this case, we just wanted to simulate some genes that can act reliably as markers for the species tree, so we made the gene trees to reproduce perfectly the topology of the species tree by simply setting the rates of all Genome level events to zero. Although this is not "realistic", in our case this is everything we need, since once we perform analysis like this in real life we will use markers that have to evolve along the species tree. We did spend some time looking at the time scale of the tree to get the scaling parameter right since this controls the number of substitution taking place per unit of time which is what we need to know in a molecular clock analysis. 
+For example, in the [Example 1](https://github.com/AADavin/ZOMBI/wiki/Example-1:-Generating-data-to-test-Molecular-Clocks-inference), we want to simulate a dataset that can be used as a benchmark for molecular clock studies. In this case, we just wanted to simulate some genes that can act reliably as markers for the species tree, so we made the gene trees to reproduce perfectly the topology of the species tree by simply setting the rates of all Genome level events to zero. Although this is not "realistic", in our case this is everything we need, since once we perform analysis like this in real life we will use markers that have to evolve along the species tree. We did spend some time looking at the time scale of the tree to get the scaling parameter right since this controls the number of substitution taking place per unit of time which is what we need to know in a molecular clock analysis. 
 
 In most scientific studies, navigating through the sea of parameters is more an art than a science: one needs to understand what are the most relevant factors and develop a good intuition on how those factors can influence or not the results of the experiment.
 
@@ -43,7 +43,6 @@ You can also check this:
 Estimation of Duplication, Loss and Transfer rate -> ALE can be used to estimate the rates of these events. However, bear in mind that the units of **ALE** and **Zombi** differ: ALE estimates gene family-wise rates, while Zombi uses genome-wise rate. A broad approximation between the two can be obtained by multiplying the mean ALE-inferred rate computed over N families by the number of families in the simulated genome.
 
 A relevant reading can be:
-
 
 Estimation of Inversion rates-> 
 
