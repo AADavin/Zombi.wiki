@@ -104,7 +104,7 @@ readdiv -x 1000 20 chain1
 
 ### Comparing Real dates with Inferred dates
 
-![InferrenceWithoutCalibrations](https://github.com/AADavin/ZOMBI/blob/master/Images/NoCalib.png)
+![InferrenceWithoutCalibrations](https://github.com/AADavin/ZOMBI/blob/master/Images/UnCalib.png)
 
 ### Adding a calibration
 
@@ -118,7 +118,7 @@ We write that constraint in a file and now we launch PhyloBayes with the command
 
 `pb -ugam -rp 100 30 -d Aln.phy -T MyTree.nwk -cal Calib.txt chain_calib1`
 
-![1Calib](https://github.com/AADavin/ZOMBI/blob/master/Images/1Calib.png)
+![Calib](https://github.com/AADavin/ZOMBI/blob/master/Images/Calib.png)
 
 ## Where to go from here?
 
