@@ -1,5 +1,3 @@
-# UNDER CONSTRUCTION
-
 In this tutorial, we show how **Zombi** can be used to generate data to test the reliability of Molecular Clock analyses. You can use the parameters files found in the folder Tutorial/Tutorial1. 
 
 _Please bear in mind that this is just a small tutorial on **Zombi** and by no means a thorough analysis of Molecular Clock inference!_
