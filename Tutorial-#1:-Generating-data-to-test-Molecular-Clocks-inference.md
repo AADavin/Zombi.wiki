@@ -59,7 +59,7 @@ We will set the SCALING to 0.2 / 100 = 0.002
 
 In the file Example1/SequenceParameters.tsv the SCALING parameter is already set to that value. I also changed the default WAG to LG, and the default length of the simulated sequence to 500.
 
-# Using the Su mode
+## Using the Su mode
 
 We could run now the Sequence basic mode (S), but this will make things too easy. If we did this, we would generate a sequence evolving according to the strict molecular clock assumption (meaning that the substitution rate is constant through time and through time, one assumption that we have seen is violated most of the time)
 
@@ -121,24 +121,32 @@ Which creates a consensus chronogram and a bunch of other files
 
 ### Comparing Real dates with Inferred dates
 
+With a bit of Python scripting and making use of the [ETE3](http://etetoolkit.org/) library (a great library for the phylogeneticist toolbox), I parsed the results from Zombi and the results from PhyloBayes
+
 ![InferrenceWithoutCalibrations](https://github.com/AADavin/ZOMBI/blob/master/Images/UnCalib.png)
+
+Given that we are using simulated data, we do know the real age of the nodes (I wrote Million of Years as the time unit, but it could be any other time unit actually). We see that without any calibration and only the uninformative prior for the age of the root, PhyloBayes has a hard time guessing the right age of the speciation nodes.
 
 ### Adding a calibration
 
-What happens if we add a calibration? For that, I am going to assume that there is a fossil for the species n130. In our tree, the species n130 lives from time 53.58 and goes extinct without descendants at time 76.85  (you can see that very easily in the file T/Events.tsv).
+What happens if we add a single calibration? Is this enough to estimate correct rates even in the presence of quite a few clades that are evolving substantially faster than usual? To answer that, I am going to assume that there is a fossil for the species n130. In our tree, the species n130 lives from time 53.58 and goes extinct without descendants at time 76.85  (you can see that very easily in the file T/Events.tsv).
 
-Let us say that this species leaves a fossil exactly halfway through its existence (65.215). We retrieve that fossil at the present time and we are able to date it (using radioactive decay or any other absolute dating technique). We see that the fossil is 100 - 65.215 = 34.785 years old (or any other unit of time you find useful! Say million of years for instance!)
+Let us say that this species leaves a fossil exactly halfway through its existence (65.215). We retrieve that fossil at the present time and we are able to date it (using radioactive decay or any other absolute dating technique). We see that the fossil is 100 - 65.215 = 34.785 million years old (or any other unit of time you find useful!)
 
-If we are able to place the fossil in the phylogeny, we will see that the branching point of the fossil in the extant phylogeny is the lineage n22. We can say then, that the minimum constraint for the age of that node is 34.785
+If we are able to place the fossil in the phylogeny, we will see that the most common ancestor of that lineage that is present in the extant phylogeny is the lineage n22. We can say then, that the minimum constraint for the age of that node (node n22) is 34.785. 
 
 We write that constraint in a file and now we launch PhyloBayes with the command:
 
 `pb -ugam -rp 100 30 -d Aln.phy -T MyTree.nwk -cal Calib.txt chain_calib1`
 
+Now the results look like this
+
 ![Calib](https://github.com/AADavin/ZOMBI/blob/master/Images/Calib.png)
+
+We see that the correct ages fall always in the 95% Confidence Interval estimate by PhyloBayes (though almost always in the lower side!)
 
 ## Where to go from here?
 
-This tutorial was only a Toy example of the analyses that can be performed with Zombi. A more thorough study of Molecular Clock would imply generating different datasets, using a different range of parameters and a more clear definition of the goal. Zombi makes these sort of analyses very easy and I hope that the scientific community can benefit from it.
+This tutorial was only a toy example of the analyses that can be performed with Zombi. A more thorough study of Molecular Clock would imply generating different datasets, using a different range of parameters and a more clear definition of the goal. Zombi makes these sort of analyses very easy and I hope that the scientific community can benefit from it.
 
 
