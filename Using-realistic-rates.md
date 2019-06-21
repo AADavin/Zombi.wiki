@@ -1,16 +1,10 @@
 # UNDER CONSTRUCTION
 
-Zombi is a model with many different parameters and one can easily wonder what rates can be sensible to use for the different types of events.
-
-This problem, however, does not have an easy answer. The literature in this area is very rich since **Zombi** models processes that go from the extinction and appearance of new species to the substitution in the DNA. So far, there is no single piece of software that can be used to estimate all rates at once. Besides, the parameters can change widely depending on what we are trying to simulate: we do not expect the same Lateral Gene Transfer rate in bacteria than in mammals, for example.
-
- However, most of the times you use **Zombi**, you will most likely focus on a specific phylogenetic aspect and you only have to deal with the most relevant rates in your study.
+Most of the times you use **Zombi**, you will most likely focus on a specific phylogenetic aspect and you only have to deal with the most relevant rates in your study.
 
 For example, in the [Example 1](https://github.com/AADavin/ZOMBI/wiki/Example-1:-Generating-data-to-test-Molecular-Clocks-inference), we want to simulate a dataset that can be used as a benchmark for molecular clock studies. In this case, we just wanted to simulate some genes that can act reliably as markers for the species tree, so we made the gene trees to reproduce perfectly the topology of the species tree by simply setting the rates of all Genome level events to zero. Although this is not "realistic", in our case this is everything we need, since once we perform analysis like this in real life we will use markers that have to evolve along the species tree. We did spend some time looking at the time scale of the tree to get the scaling parameter right since this controls the number of substitution taking place per unit of time which is what we need to know in a molecular clock analysis. 
 
-In most scientific studies, navigating through the sea of parameters is more an art than a science: one needs to understand what are the most relevant factors and develop a good intuition on how those factors can influence or not the results of the experiment.
-
-if you are not convinced yet, I point you out to some of the most relevant papers I know of regarding the estimation of the event rates for the different kind of events. 
+if you are not convinced yet, I point you out to some of the most relevant papers regarding the estimation of the event rates for the different kind of events. 
 
 ## **Species level**
 
@@ -55,15 +49,4 @@ Estimation of Origination rates-> The software Count
 **Sequence level**
 
 Use of the Scaling parameter ->
-
-
-Want to discuss more on this? Do not hesitate to send me an email:
-
-
-
-
-
-
-
-
 
