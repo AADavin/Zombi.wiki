@@ -1,3 +1,5 @@
+# UNDER THE CONSTRUCTION
+
 Over the last decades, and especially since the first bacterial genomes were sequenced, there has been an increasing interest in Lateral Gene Transfers and how they impact our understanding of phylogenies. Lateral Gene Transfers introduce topological changes between the gene trees and the species tree, blurring this way the underlying vertical evolution.
 
 In the search of good markers, biologists resort to genes that must have evolved following the species tree. Some good candidates are genes that are found in a single copy and that are universal to all the species in the dataset. This, however, does not guarantee that those genes have not been transferred!
