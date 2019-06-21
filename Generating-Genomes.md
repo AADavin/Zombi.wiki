@@ -80,7 +80,7 @@ events taking place in that gene family. There are 3 fields.
 [nodescode]: https://github.com/AADavin/Zombi/blob/master/Images/NodesCode.png "Nodes codes"
 ![alt text][nodescode]
 
-* **L, I, C, O and F**: 2 fields separated by semicolons. First, the species tree branch where the event takes place and second, the identifier of the gene affected
+* **L, I, P, O and F**: 2 fields separated by semicolons. First, the species tree branch where the event takes place and second, the identifier of the gene affected
 
 **GeneTrees**: A folder containing the gene trees corresponding to the evolution of the different families and the gene trees pruned so that only surviving genes are represented.
  
