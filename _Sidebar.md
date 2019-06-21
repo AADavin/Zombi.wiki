@@ -13,4 +13,4 @@
 * [Sampling species](https://github.com/AADavin/SimuLyon/wiki/Sampling-species)
 * [**Tutorial 1**. Testing Molecular Clock](https://github.com/AADavin/ZOMBI/wiki/Tutorial-%231:-Generating-data-to-test-Molecular-Clocks-inference)
 * [**Tutorial 2**. Studying the impact of LGT](https://github.com/AADavin/ZOMBI/wiki/Tutorial-%232-Studying-the-impact-of-LGT)
-* Using realistic rates
+* [Using realistic rates](https://github.com/AADavin/ZOMBI/wiki/Using-realistic-rates)
