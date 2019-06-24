@@ -8,7 +8,7 @@ The goal of this tutorial is simulating some data that allows us to test the eff
 
 To begin, let us compute a Species Tree using
 
-`python3 Zombi.py T ./Examples/Example1/SpeciesTreeParameters.tsv ./MC_test`
+`python3 Zombi.py T ./Tutorials/Tutorial1/SpeciesTreeParameters.tsv ./MC_test`
 
 This generates a Complete Tree, i.e. a tree with dead lineages and extant clades too.
 You can inspect the file "SpeciesTreeParameters" and check a few things. We changed the STOPPING_RULE to 1, to make the total time 100 (time units), from the initial genome to the leaves. 
@@ -29,7 +29,7 @@ Another thing to notice is that the total branch length of this tree from the ro
 
 Then, we will simulate some sequences evolving along the tree. In a Molecular Clock analysis we want to use good markers of the Species Tree and for that reason, we are going to simulate a genome in which no events are taking place. Transfer, duplication and losses alter the topology of the gene trees making them different from the species tree (you can check the Tutorial #2 to know more about this). We will simulate a single gene tree reproducing the same topology of the Species Tree
 
-`python3 Zombi.py G ./Examples/Example1/GenomeParameters.tsv ./MC_test`
+`python3 Zombi.py G ./Tutorials/Tutorial1/GenomeParameters.tsv ./MC_test`
 
 You can see that we changed a few things in the file GenomeParameters.tsv
 
@@ -55,7 +55,7 @@ Let us say that we want to have a tree with a total branch length of 0.2. This m
 
 We will set the SCALING to 0.2 / 100 = 0.002
 
-In the file Example1/SequenceParameters.tsv the SCALING parameter is already set to that value. I also changed the default WAG to LG, and the default length of the simulated sequence to 500.
+In the file Tutorial1/SequenceParameters.tsv the SCALING parameter is already set to that value. I also changed the default WAG to LG, and the default length of the simulated sequence to 500.
 
 ## Using the Su mode
 
@@ -63,7 +63,7 @@ We could run now the Sequence basic mode (S), but this will make things too easy
 
 Instead, let us use the advanced mode Su. To use this mode, you need first to run the script RateCustomizer
 
-`python RateCustomizer.py S Examples/Example1/SequenceParameters.tsv MCtest/`
+`python RateCustomizer.py S Tutorials/Tutorial1/SequenceParameters.tsv MCtest/`
 
 This creates a new folder. We go to 
 
