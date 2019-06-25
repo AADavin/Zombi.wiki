@@ -63,11 +63,11 @@ We could run now the Sequence basic mode (S), but this will make things too easy
 
 Instead, let us use the advanced mode Su. To use this mode, you need first to run the script RateCustomizer
 
-`python RateCustomizer.py S Tutorials/Tutorial1/SequenceParameters.tsv MCtest/`
+`python RateCustomizer.py S Tutorials/Tutorial1/SequenceParameters.tsv MC_test/`
 
 This creates a new folder. We go to 
 
-/MCTest/CustomRates
+/MC_Test/CustomRates
 
 And we open the file (just to have a look) GT_Subsitution_rates
 
@@ -79,7 +79,7 @@ In this file, we have a complete list of all the branches of the Species Tree al
 
 For example:
 
-The branch n47 has a length of 34.943. Due to the scaling, the would expect that in that branch of the Species Tree, the gene family accumulates ~0.07 substitutions per site. However, in the file ST_Substitution_rates we see that the branch n47 has an associated rate multiplier of 0.34, making the effective substitution rate in that branch ~0.02 (34.943 * 0.002 * 0.34).
+The branch n47 has a length of 34.943. Due to the scaling, we would expect that in that branch of the Species Tree, the gene family accumulates ~0.07 substitutions per site. However, in the file ST_Substitution_rates we see that the branch n47 has an associated rate multiplier of 0.34, making the effective substitution rate in that branch ~0.02 (34.943 * 0.002 * 0.34).
 
 With a bit of scripting (or patience, opening the file in a text editor), you can change the values here and try very different multipliers. You could try for example to use very large substitution rate multipliers to certain specific branches of the Species Tree and see if this misleads the analysis.
 
@@ -87,7 +87,7 @@ In our case, we are going to change the rate substitution multipliers of some br
 
 Finally, time to simulate the sequences using:
 
-`python ../ZOMBI/Zombi.py Su SequenceParameters.tsv MCtest/`
+`python ../ZOMBI/Zombi.py Su SequenceParameters.tsv MC_test/`
 
 **Please notice that the mode to use is Su and not S**! Otherwise, Zombi will ignore the custom rates that we just created.
 
