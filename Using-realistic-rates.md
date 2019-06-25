@@ -4,7 +4,7 @@ Most of the times you use **Zombi**, you will most likely focus on a specific ph
 
 For example, in the [Tutorial 1](https://github.com/AADavin/ZOMBI/wiki/Example-1:-Generating-data-to-test-Molecular-Clocks-inference), we want to simulate a dataset that can be used as a benchmark for molecular clock studies. In this case, we just wanted to simulate some genes that can act reliably as markers for the species tree, so we made the gene trees to reproduce perfectly the topology of the species tree by simply setting the rates of all Genome level events to zero. Although this is not "realistic", in our case this is everything we need, since once we perform analysis like this in real life we will use markers that have to evolve along the species tree. We did spend some time looking at the time scale of the tree to get the scaling parameter right since this controls the number of substitution taking place per unit of time which is what we need to know in a molecular clock analysis. 
 
-if you are not convinced yet, I point you out to some of the most relevant papers regarding the estimation of the event rates for the different kind of events. 
+If you are not convinced yet, I point you out to some of the most relevant papers regarding the estimation of the event rates for the different kind of events. 
 
 ## **Species level**
 
