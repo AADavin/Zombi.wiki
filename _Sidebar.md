@@ -7,6 +7,7 @@
 * [**Generating Genomes**](https://github.com/AADavin/SimuLyon/wiki/Generating-Genomes/)
   * [User-defined rates (Gu)](https://github.com/AADavin/ZOMBI/wiki/User-defined-rates-(Gu))
   * [Full genome (Gf)](https://github.com/AADavin/ZOMBI/wiki/Full-genome-(Gf))
+  * [Family-wise rates (Gm)](https://github.com/AADavin/ZOMBI/wiki/Family-wise-rates-(Gm))
 * [**Generating Sequences**](https://github.com/AADavin/SimuLyon/wiki/Generating-Sequences/)
   * [User-defined rates (Su)](https://github.com/AADavin/ZOMBI/wiki/User-defined-rates-(Su))
   * [Full genome (Sf)](https://github.com/AADavin/SimuLyon/wiki/Full-genome-(Sf))
