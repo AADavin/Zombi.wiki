@@ -24,7 +24,7 @@ To determine what is the region affected, Zombi perform these computations
 2. For every starting point in the genome (every gene), compute the weighted probability of the event affecting that region, by **multiplying** the rate of the event of every gene affected by the event. 
 3. Choose the starting point according to the weights computed in 2.
 
-This can result in some interesting emergent properties, such as making genes in the vicinity of essential genes (genes with a loss rate equals to 0) harder to be lost event.
+This can result in some interesting emergent properties, such as making genes in the vicinity of essential genes (genes with a loss rate equals to 0) harder to be lost.
 
 ### Choosing your rates
 
