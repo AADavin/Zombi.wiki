@@ -2,6 +2,13 @@ In this tutorial, we will use the **Gm** mode to generate genomes that have evol
 
 ***
 
+## Introduction
+
+![](https://github.com/AADavin/ZOMBI/blob/master/Images/DCyano.png)
+![](https://github.com/AADavin/ZOMBI/blob/master/Images/TCyano.png)
+![](https://github.com/AADavin/ZOMBI/blob/master/Images/LCyano.png)
+
+
 ## Simulating the Species Tree
 
 To begin, let us compute a Species Tree using
