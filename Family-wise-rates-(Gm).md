@@ -16,7 +16,7 @@ As you can see, it contains 6 genes from 3 different Gene Families. To compute t
 
 If in this example, the origination rate is set to 2, the effective rate to compute the next event would be 25, since Originations use still genome-wise rates.
 
-Think carefully what rates you are using because it can make a big differences from not having enough events or having too many!
+Think carefully what rates you are using because it can make a big difference from not having enough events or having too many!
 
 ***
 
