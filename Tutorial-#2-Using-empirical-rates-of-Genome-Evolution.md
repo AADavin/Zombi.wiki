@@ -1,10 +1,9 @@
 # UNDER THE CONSTRUCTION
 
-Over the last decades, and especially since the first bacterial genomes were sequenced, there has been an increasing interest in Lateral Gene Transfers and how they impact our understanding of phylogenies. Lateral Gene Transfers introduce topological changes between the gene trees and the species tree, making harder the inference of the later.
+In this tutorial, we will use the Gm mode to generate genomes that have evolved according to empirical rates of evolution, in this case, Duplication, Transfer and Loss rates estimated in a dataset of Cyanobacteria.  The rates were computed using ALEml undated using the CPPs in [Davin et al 2018](https://www.nature.com/articles/s41559-018-0525-3) and can be found in:
+...
 
-In the search of good markers, biologists resort to genes that must have evolved following the species tree. Some good candidates are genes that are found in a single copy and that are universal to all the species in the dataset. This, however, does not guarantee that those genes have not been transferred!
-
-In this tutorial, we will simulate a dataset containing genomes with supposedly good markers (meeting those two requirements) but which have been transferred between different lineages. We will see whether we can still recover the Species Tree in spite of the Lateral Gene Transfers
+The Gm mode allows the user to use family-wise rates for events of Duplication, Transfer and Loss. These rates can be estimated using programmes such as [ALE](https://github.com/ssolo/ALE)
 
 ***
 
@@ -12,15 +11,9 @@ In this tutorial, we will simulate a dataset containing genomes with supposedly 
 
 To begin, let us compute a Species Tree using
 
-`python3 Zombi.py T ./Examples/Tutorial2/SpeciesTreeParameters.tsv TRANSFER_test`
+`python3 Zombi.py T ./Examples/Tutorial2/SpeciesTreeParameters.tsv EmpiricalRates`
 
-We simulated a Species Tree with 50 living species (for that, we set STOPPING_RULE = 1). This creates a set of files that you can inspect going to the new folder ./TRANSFER_test/T
-
-We will use a Speciation rate of 1 and an Extinction rate of 0.2
-
-In real life, we try to retrieve the "Extant Tree" (./TRANSFER_test/T/ExtantTree.nwk), which is composed of the extant lineages and their ancestors
-
-The resulting tree has a **total length of 2.112 units of time** from the root to the leaves
+We simulated a Species Tree with a total length of 1. This is important!
 
 ## Simulating the Genome
 
