@@ -1,15 +1,19 @@
-# UNDER CONSTRUCTION
 
-In this tutorial, we will use the **Gm** mode to generate genomes that have evolved according to empirical rates of evolution. In this case, we will use Duplication, Transfer and Loss rates estimated in a dataset of Cyanobacteria (using the dataset found in [Davin et al 2018](https://www.nature.com/articles/s41559-018-0525-3) The rates can be found [here](https://github.com/AADavin/ZOMBI/blob/master/Tutorials/Tutorial2/CyanoRates.tsv). You can try as well with rates of evolution inferred in Archaea (from the same paper), using the rates [here](https://github.com/AADavin/ZOMBI/blob/master/Tutorials/Tutorial2/ArchaeaRates.tsv).
+A frequent question when using Zombi can be: what rates should I use? Zombi is a parameter rich model capable of simulating processes very diverse.
+
+In this tutorial, we will use the **Gm** mode to generate genomes that have evolved according to empirical rates of evolution estimated from a real dataset of Cyanobacteria (from [Davin et al 2018](https://www.nature.com/articles/s41559-018-0525-3) The rates can be found [here](https://github.com/AADavin/ZOMBI/blob/master/Tutorials/Tutorial2/CyanoRates.tsv). You can try as well with rates of evolution inferred in Archaea (from the same paper), using the rates [here](https://github.com/AADavin/ZOMBI/blob/master/Tutorials/Tutorial2/ArchaeaRates.tsv).
 
 ***
 
 ## Introduction
 
+Current models of probabilistic inference can estimate family-wise rates (in opposition to genome-wise rates used normally by Zombi) of evolution. One of these methods is ALE, a reconciliation algorithm that is able to estimate Duplication, Transfer and Loss rates of a gene family by reconciling Gene Trees and Species Tree, and accounting for the uncertainty existing in the Gene Tree. In Davin et al 2018 we estimated those rates for different datasets. Here you have the rates od these events in Cyanobacteria
+
 ![](https://github.com/AADavin/ZOMBI/blob/master/Images/DCyano.png)
 ![](https://github.com/AADavin/ZOMBI/blob/master/Images/TCyano.png)
 ![](https://github.com/AADavin/ZOMBI/blob/master/Images/LCyano.png)
 
+We will simulate a dataset with Zombi in which the gene family rates are sampled from those empirical distributions.
 
 ## Simulating the Species Tree
 
