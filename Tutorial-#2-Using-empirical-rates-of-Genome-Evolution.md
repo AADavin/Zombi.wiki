@@ -43,5 +43,8 @@ Please, notice several things:
 
 ## Gene families in Zombi
 
-I plotted the distribution o 
+To get the family rates of each simulated gene family simply go to 
 
+`EmpiricalRates/Genomes/G/Family_rates.tsv`
+
+The rates are adjusted to the length of the simulated tree
