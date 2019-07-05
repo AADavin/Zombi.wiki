@@ -46,6 +46,8 @@ The second way is that you provide a file to Zombi such as this [one](https://gi
 
 You need a header and 4 columns containing the gene family name (not use), and Duplication, Loss and Transfer rates. Every time a new family is added to the Genome (even for those gene families in the Initial Genome), the gene family samples a row from this file to determine the rates. 
 
+Follow Tutorial 2 if you want to understand how to use user-given rates
+
 ## Output
 
 **Family_rates.tsv**
