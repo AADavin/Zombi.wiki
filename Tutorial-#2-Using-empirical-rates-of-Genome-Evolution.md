@@ -27,7 +27,7 @@ In this example, we simulated 40 species
 
 This might take a few minutes. Simply run:
 
-`python3 Zombi.py G ./Examples/Tutorial2/GenomeParameters.tsv EmpiricalRates`
+`python3 Zombi.py Gm ./Examples/Tutorial2/GenomeParameters.tsv EmpiricalRates`
 
 Please, notice several things:
 
