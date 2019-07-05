@@ -1,4 +1,4 @@
-This model allows the user to use gene family rates for events of duplication, transfer and loss, instead of genome-wise rates. The main advantage of this mode is that there are some available programmes that can be used to estimate these rates in real datasets. You can see more about this in the Tutorial #2, where we simulate genomes using D, T and L rates inferred from a real dataset of Cyanobacteria. You can find inferred rates from Archaea too using the rates found [here](https://github.com/AADavin/ZOMBI/blob/master/Tutorials/Tutorial2/ArchaeaRates.tsv")
+This model allows the user to use gene family rates for events of duplication, transfer and loss, instead of genome-wise rates. The main advantage of this model is that family-wise rates are easier to estimate from real datasets. You can see more about this in the Tutorial #2, where we simulate genomes using D, T and L rates inferred from a real dataset of Cyanobacteria. You can find inferred rates from Archaea too using the rates found [here](https://github.com/AADavin/ZOMBI/blob/master/Tutorials/Tutorial2/ArchaeaRates.tsv")
 
 ### What is the difference between gene-family rates and genome-rates?
 
