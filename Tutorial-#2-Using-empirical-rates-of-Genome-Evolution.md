@@ -25,7 +25,12 @@ In this example, we simulated 40 species
 
 ## Simulating the Genome
 
-This might take a few minutes. Simply run:
+This might take a few minutes. 
+
+Inspect the ./Examples/Tutorial2/GenomeParameters.tsv file with a text editor and make sure that in the field:
+RATE_FILE there is the complete path to the file ./Tutorials/Tutorial2/CyanoRates.tsv
+
+Then, just run:
 
 `python3 Zombi.py Gm ./Examples/Tutorial2/GenomeParameters.tsv EmpiricalRates`
 
@@ -38,5 +43,5 @@ Please, notice several things:
 
 ## Gene families in Zombi
 
-
+I plotted the distribution o 
 
