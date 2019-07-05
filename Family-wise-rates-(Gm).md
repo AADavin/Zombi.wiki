@@ -33,7 +33,9 @@ There are two main ways of choosing the rates in the simulation
 In the first case, you simply provide those rates by changing DUPLICATION, TRANSFER and LOSS in the GenomeParameters.tsv file. For example, you can use:
 
 DUPLICATION f:0.2
+
 TRANSFER f:0.2
+
 LOSS u:0;0.1
 
 All gene families will have a fixed rate of 0.2 for duplications and transfers and a random value for losses, sampled from a uniform distribution U(0, 0.1). 
