@@ -123,6 +123,14 @@ affected by an event
 
 A number between 0 and 1 controlling the probability of replacement transfers (they only happen if there is a homologous position in the recipient genome)
 
+**ASSORTATIVE_TRANSFER**
+
+If True, the recipient lineage is chosen according to a probability proportional to e ^ -alpha * the normalized phylogenetic distance. This option can be used to make transfers to be more likely between closely related lineages. The higher the alpha parameter, the more noticeable this effect will be.
+
+**ALPHA**
+
+See previous parameter
+
 **INITIAL_GENOME_SIZE**
 
 Number of gene families present in the initial genome
