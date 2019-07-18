@@ -1,14 +1,14 @@
-This model allows the user to use gene family rates for events of duplication, transfer and loss, instead of genome-wise rates. The main advantage of this model is that family-wise rates are easier to estimate from real datasets. You can see more about this in the Tutorial #2, where we simulate genomes using D, T and L rates inferred from a real dataset of Cyanobacteria. 
+This model allows the user to use gene family rates for events of duplication, transfer and loss, instead of genome-wise rates. The main advantage of this model is that gene family rates are easier to estimate from real datasets. You can see more about this in the Tutorial #2, where we simulate genomes using D, T and L rates inferred from a real dataset of Cyanobacteria. 
 
 ### What is the difference between gene-family rates and genome-rates?
 
 In the basic mode G, the frequency of events is controlled using genome-wise events. For instance, let us say that, in the basic mode G, the Duplication rate is set to 1 and the Loss rate is set to 0.5. All the other rates are set to 0. The extension parameter for both Duplications and Losses is set to 1 (one gene affected per event). This gives a total rate of 1.5. For a given branch, the occurrence time of the next event is computed by sampling a number from an exponential distribution with lambda = 1 / 1.5. The specific event is sample according to the rate (duplication are twice as likely than losses) and it will affect a single gene randomly chosen
 
-In the Gm mode, some of the events (D, T, L) can use gene family rates. Let us look at the next genome and the correspoding rates of its different Gene Families
+In the Gm mode, some of the events (D, T, L) can use family-wise rates, specific for each gene family. Let us look at the next genome and the corresponding rates of its different Gene Families
 
 ![Example Gm](https://github.com/AADavin/ZOMBI/blob/master/Images/GmExample.png)
 
-As you can see, it contains 6 genes from 3 different Gene Families. To compute the occurrence time of the next event, Zombi performs a weigthed sum over all the genes in the genome and then samples from an exponential distribution. The effective rate in this example is 23 (1 for the yellow gene, 12 for the red genes and 10 for the blue genes).
+As you can see, it contains 6 genes from 3 different Gene Families. To compute the occurrence time of the next event, Zombi performs a weighted sum over all the genes in the genome and then samples from an exponential distribution. The effective rate in this example is 23 (1 for the yellow gene, 12 for the red genes and 10 for the blue genes).
 
 If in this example, the origination rate is set to 2, the effective rate to compute the next event would be 25, since Originations use still genome-wise rates.
 
@@ -16,11 +16,9 @@ Think carefully what rates you are using because it can make a big difference fr
 
 ### Extensions
 
-If the extension parameter of an event is < 1, more than one genes can be affected by the same event. 
+If an event occurs simultaneously to more than one gene, **Zombi** performs these computations to determine the exact genes affected:
 
-To determine what is the region affected, Zombi perform these computations
-
-1. Choose the event, and choose the extension of the event
+1. Determine the extension of the event
 2. For every starting point in the genome (every gene), compute the weighted probability of the event affecting that region, by **multiplying** the rate of the event of every gene affected by the event. 
 3. Choose the starting point according to the weights computed in 2.
 
