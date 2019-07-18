@@ -21,6 +21,13 @@ Once the Complete Species Tree is computed (CST), the extinct lineages are prune
 
 **CollapsedNodes.tsv**: The second column gives the nodes of the CST that have been collapsed to create the resulting node in the EST, in the first column. You will rarely use this
 
+**Lengths.tsv**
+
+A file containing the length of the tree from the initial position to the leaves, the root, the stem and the crown (see below)
+
+![](https://github.com/AADavin/ZOMBI/blob/master/Images/Lengths.png)
+
+
 ## Parameters 
 
 **SPECIATION, EXTINCTION**
@@ -51,5 +58,3 @@ If the run attains this number of lineage the simulation is killed ant the progr
 **VERBOSE**
 
 0 not to print the progress, 1 to do it
-
-
