@@ -27,7 +27,7 @@ Another thing to notice is that the total branch length of this tree from the ro
 
 ## Simulating the (very simple) Genome
 
-Then, we will simulate some sequences evolving along the tree. In a Molecular Clock analysis we want to use good markers of the Species Tree and for that reason, we are going to simulate a genome in which no events are taking place. Transfer, duplication and losses alter the topology of the gene trees making them different from the species tree (you can check the Tutorial #2 to know more about this). We will simulate a single gene tree reproducing the same topology of the Species Tree
+Then, we will simulate some sequences evolving along the tree. In a Molecular Clock analysis we want to use good markers of the Species Tree and for that reason, we are going to simulate a genome in which no events are taking place. Transfer, duplication and losses alter the topology of the gene trees making them different from the species tree. We will simulate a single gene tree reproducing the same topology of the Species Tree
 
 `python3 Zombi.py G ./Tutorials/Tutorial1/GenomeParameters.tsv MC_test`
 
@@ -49,9 +49,9 @@ Finally, we want to simulate the sequence evolving under the gene tree. We will 
 
 The most important parameter we want to study is the SCALING parameter. By default is 1. Since our gene total branch length from the Initial Genome (the starting point of the stem) to the leaves is 100, this means that, on average, each position in the sequence will have 100 substitutions.
 
-This is clearly too high (if this were a real example with this substitution rate, we couldn't even group those sequences as homologous in the first place). For this reason, we change the scaling parameter to something reasonable (to see what is reasonable, check the "Using realistic estimates" section of this wiki).
+This is clearly too high (if this were a real example with this substitution rate, we couldn't even group those sequences as homologous in the first place). For this reason, we change the scaling parameter to a smaller quantity.
 
-Let us say that we want to have a tree with a total branch length of 0.2. This means that from the root to the leaves, each position in the sequence has experience on average 0.2 substitutions.
+Let us say that we want to have a tree with a total branch length of 0.2. This means that from the to the initial genome to the leaves, each position in the sequence has experience on average 0.2 substitutions.
 
 We will set the SCALING to 0.2 / 100 = 0.002
 
@@ -93,7 +93,7 @@ Finally, time to simulate the sequences using:
 
 ## Bonus. Testing the Molecular Clock.
 
-I will use PhyloBayes because it is the software I a most familiar with. It is pretty straightforward to use and gives you and includes a model (CAT) that is the gold standard to the reconstruction of good phylogenies. Check [PhyloBayes](http://www.atgc-montpellier.fr/phylobayes/). 
+I will use PhyloBayes because it is the software I a most familiar with. It is pretty straightforward to use and it includes many nice features. Check [PhyloBayes](http://www.atgc-montpellier.fr/phylobayes/). 
 
 We have already generated some dataset we can use to test how good are Molecular Clock analysis. The rest of the tutorial is an example analysis. You don't have to reproduce the steps I took, only understand what I do! 
 
@@ -101,7 +101,7 @@ We have already generated some dataset we can use to test how good are Molecular
 
 I created a folder where I put the alignment (that I converted to Phylip format to make it compatible with PhyloBayes, using SeaView) and the Extant Tree. To clarify, the alignment is the file 1_pruned.fasta, containing the sequence of the extant clades exclusively. 
 
-Before running the analysis I had to perform some routinary and boring bioinformatic tricks to make the things run. First one was making the names in the alignment be the same that the names that we have in the species tree (I did this using some magic Vim, removing the characters that go after the underscore). Second, I had to remove the inner nodes of the Extant Tree, otherwise, PhyloBayes does not accept the tree (I wrote a script to do this)
+Before running the analysis I had to perform some routinary and boring bioinformatic tricks to make the things run. First one was making the names in the alignment be the same that the names that we have in the species tree (I did this using some tricks in Vim, removing the characters that go after the underscore). Second, I had to remove the inner nodes of the Extant Tree, otherwise, PhyloBayes does not accept the tree (I wrote a script to do this)
 
 Then, I launch PhyloBayes. I use the UGAM model, and I will say that I have a rather good idea of where the root of my tree is. I set a prior for the root of 100, 30. I used the CAT model with the Poisson exchangeabilities, but I could have used LG too (if you are still reading you probably know what I am talking about!). The command in PhyloBayes looks like:
 
@@ -145,6 +145,5 @@ We see that the correct ages fall always in the 95% Confidence Interval estimate
 
 ## Where to go from here?
 
-This tutorial was only a toy example of the analyses that can be performed with Zombi. A more thorough study of Molecular Clock would imply generating different datasets, using a different range of parameters and a more clear definition of the goal. Zombi makes these sort of analyses very easy and I hope that the scientific community can benefit from it.
-
+This tutorial was only a toy example of the analyses that can be performed with Zombi. A more thorough study of Molecular Clock would imply generating different datasets, using a different range of parameters and a more clear definition of the goal. Zombi makes these sort of analyses very easy to perform.
 
