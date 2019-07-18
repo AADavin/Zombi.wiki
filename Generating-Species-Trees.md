@@ -25,7 +25,7 @@ Once the Complete Species Tree is computed (CST), the extinct lineages are prune
 
 A file containing the length of the tree from the initial position to the leaves, the root, the stem and the crown (see below)
 
-![](https://github.com/AADavin/ZOMBI/blob/master/Images/Lengths.png)
+![](https://github.com/AADavin/ZOMBI/blob/master/Images/Lengths.png height = "500" width="300"/)
 
 
 ## Parameters 
