@@ -9,7 +9,7 @@ There are **three main basic modes** to run **Zombi**: **T** (species Tree), **G
 ![](https://github.com/AADavin/ZOMBI/blob/master/Images/ZombiGraphicAbstract.png)
 
 You must run the computations in sequential order. This means that:
-Computing **genomes** requires having computed previously a species tree computed with the T mode and 
+Computing **genomes** requires having computed previously a **species tree** computed with the T mode and 
 computing **sequences** requires having computed previously **genomes** with the G mode.
 
 * [Generating Species Trees (T)](https://github.com/AADavin/ZOMBI/wiki/Generating-Species-Trees)
@@ -21,6 +21,3 @@ computing **sequences** requires having computed previously **genomes** with the
 Besides these three main modes, there are other 8 advanced modes that you can use to obtain species tree, genomes and sequences using different evolutionary models. Here you can see a table summarizing all the currently existing modes in Zombi:
 
 ![](https://github.com/AADavin/ZOMBI/blob/master/Images/ZombiModes.png)
-
-
-
