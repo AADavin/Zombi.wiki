@@ -37,7 +37,7 @@ Then, just run:
 Please, notice several things:
 
 1. The rates of D, T and L are sampled (with replacement) from the file provided, in this case, from a Cyanobacteria dataset. 
-2. The parameter SCALE_RATES is equal True. This **divides** the provided rates by the crown length of the tree and makes comparable the Family rates and the estimated rates by **ALE undated**
+2. The parameter SCALE_RATES is equal True. This **divides** the provided rates by the crown length of the tree and makes comparable the family rates and the estimated rates by **ALE undated**
 3. In the default example, all the extensions are set to 1, meaning that every event affects genes individually (something assumed by ALE). 
 4. Originations, Transpositions and Inversions are in the default example set to 0. If you provide a given rate to those events, please bear in mind that the rates for those events will still be genome-wise
 
