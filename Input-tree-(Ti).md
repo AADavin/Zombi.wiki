@@ -8,6 +8,6 @@ Some caveats when using this mode:
 
 **Zombi** assumes that the tree you use as input is the Complete Species Tree. This means that all living lineages have the same distance from the leaves to the root and dead lineages are shorter branches that do not arrive until the present time.
 
-Zombi **does not support multifurcation**. 
+**Zombi** does not support multifurcation. 
 
-Zombi does not support trees with **0 branch-length** either.
+**Zombi** does not support trees with **0 branch-length** either.
