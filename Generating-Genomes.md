@@ -34,16 +34,9 @@ Genomes evolve undergoing a series of events:
 
 The rates are **genome-wise**. For instance, a duplication rate of 3 means 3 duplication events per genome per unit of time.
 
-There is also an additional rate for each event. This is called the **extension_rate**. This number (between 0 and 1) is
-the p parameters of a **geometric distribution** that controls the length of the affected segment.
+There is also an additional rate for each event (except for originations) called the **extension_rate** that controls how many contiguous genes are affected simultaneously by an event. By default, it corresponds to the p parameter of a **geometric distribution** (you can use a fixed number or an uniform distribution too)
 
-For example, if DUPLICATION_EXTENSION == 1, the extension of the segment duplicated will be always 1 (meaning that only one gene is duplicated at a time)
-
-By changing this parameter we can fine tune the extension associated with the different events. If we want that inversions affect normally large chunks of the genome, it suffices to use a low p.
-
-Origination of new gene families is always of size 1, meaning that it is not possible to have an origination of two gene families in the same step of time.
-Once that the full evolution of genomes has been simulated, **Zombi** prints also the gene trees associated with the different gene families, all the events taking place
-in each gene family, the events taking place in each branch and the genomes of each node in the species tree.
+Once that the full evolution of genomes has been simulated, **Zombi** prints also the gene trees associated with the different gene families, all the events taking place in each gene family, the events taking place in each branch and the genomes of each node in the species tree.
 
 There are two other events that do not depend intrinsically on genomes but in the species tree that is used to simulate genome evolution
 
@@ -59,9 +52,8 @@ In this figure, we can see the Initial genome (IG), the Root genome (R), the anc
 
 *Some advances details regarding the genes identifiers: You might want to skip this part if you are reading this for the first time*
 
-Events that introduce nodes in the topology of the gene tree, change the identifier of the gene.
-For example, let us say that in the root we have a gene whose identifier is 1. If the genome where the gene undergoes a speciation, the two branches will inherit: one a gene whose identifier is 2 and the other one 3. A duplication will change also the identifiers of the duplicated genes. When a gene has been transferred, it changes the identifier of the gene remaining in the genome and in the recipient genome.
-This way is easy to track the events that have given rise to different tree topologies. Inversions and transpositions do not introduce changes in the tree topology and for that reason, they do not change the identifier of the affected genes.
+Events that introduce nodes in the topology of the gene tree (Duplications, Transfers, Losses, Speciations and Extinctions), change the identifier of the gene.
+For example, let us say that in the root we have a gene whose identifier is 1. If the genome where the gene undergoes a speciation, the two branches will inherit two independent genes: one a gene whose identifier is 2 and the other one 3. When a gene has been transferred, it changes the identifier of the gene remaining in the genome and in the recipient genome. This way is easy to track the events that have given rise to different tree topologies. Inversions and transpositions do not introduce changes in the tree topology and for that reason, they do not change the identifier of the affected genes.
 
 ## Output
 
@@ -116,8 +108,7 @@ The value for each type of event.
 
 **DUPLICATION_EXTENSION, TRANSFER_EXTENSION, LOSS_EXTENSION, INVERSION_EXTENSION, TRANSPOSITION_EXTENSION**
 
-The value of the p parameter of a geometric distribution that determines the extension of the genome (measured in number of genes) 
-affected by an event
+The rates controlling how many simultaneous genes are affected by an event
 
 **REPLACEMENT_TRANSFER**
 
@@ -129,7 +120,7 @@ If True, the recipient lineage is chosen according to a probability proportional
 
 **ALPHA**
 
-See previous parameter
+See the previous parameter
 
 **INITIAL_GENOME_SIZE**
 
