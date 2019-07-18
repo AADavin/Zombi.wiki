@@ -1,7 +1,9 @@
 
 ###  Gf - Full genome (Gf)
 
-This model accounts for both genes and intergenic regions, each of them with defined lengths. In this model, the different events do not affect contiguous genes but segments. To better understand this, let us look at the figure below. Here we have an example of a genome with 5 genes and 5 intergenic regions. Their respective lengths are in the tables on the right. For the sake of clarity, you can see also a linear version of the genome.
+It can be used to simulate intergenic regions and how their length is affected by different events.
+
+To better understand this, let us look at the figure below. Here we have an example of a genome with 5 genes and 5 intergenic regions. Their respective lengths are in the tables on the right. For the sake of clarity, you can see also a linear version of the genome.
 
 [gffigure1]: https://github.com/AADavin/Zombi/blob/master/Images/GfFigure1.png "Figure 1"
 ![alt text][gffigure1]
@@ -22,10 +24,10 @@ Now let us see the different events, beginning with originations
 
 Originations of new genes take place in a position within intergenes, but they do not have a parameter extension. A new gene is inserted in an intergene region, that is cut in two.
 
-[GfC]: https://github.com/AADavin/Zombi/blob/master/Images/GfC.png "Translocations"
+[GfC]: https://github.com/AADavin/Zombi/blob/master/Images/GfC.png "Transpositions"
 ![alt text][GfC]
 
-When a translocation takes place, the segment containing genes and intergenes is cut and inserted in a different position (outside the cut segment)
+When a transposition takes place, the segment containing genes and intergenes is cut and inserted in a different position (outside the cut segment)
 
 [GfI]: https://github.com/AADavin/Zombi/blob/master/Images/GfI.png "Inversions"
 ![alt text][GfI]
@@ -46,7 +48,7 @@ Duplication copy and paste the selected segment of the genome, right after the e
 [GfL]: https://github.com/AADavin/Zombi/blob/master/Images/GfL.png "Losses"
 ![alt text][GfL]
 
-There are two types of losses, and the frequency at wich they occur can be establish by changing the parameter PSEUDOGENIZATION (between 0 and 1), that gives the probability that a loss event is also a pseudogenization event.
+There are two types of losses, and the frequency at which they occur can be established by changing the parameter PSEUDOGENIZATION (between 0 and 1), that gives the probability that a loss event is also a pseudogenization event.
 
 If it is not, the affected region is removed completely from the genome. Otherwise, the genes affected become intergene regions.
 
@@ -63,4 +65,4 @@ The mean length of the intergene region is controlled by the parameter length IN
 
 ## Parametrization of the extensions
 
-The number is sampled from a geometric distribution with a parameter p equals to event_extension / ( intergene_length + mean(gene_length)). 
+The number is sampled from a geometric distribution with a parameter p equals to event_extension / ( intergene_length + mean(gene_length)). So far, this model does not support extension sampled from a non-geometric distribution.
