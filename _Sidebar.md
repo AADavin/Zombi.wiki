@@ -11,6 +11,7 @@
 * [**Generating Sequences**](https://github.com/AADavin/SimuLyon/wiki/Generating-Sequences/)
   * [User-defined rates (Su)](https://github.com/AADavin/ZOMBI/wiki/User-defined-rates-(Su))
   * [Full genome (Sf)](https://github.com/AADavin/SimuLyon/wiki/Full-genome-(Sf))
+  * [Shifting substitution rate (Ss)](https://github.com/AADavin/SimuLyon/wiki/)
 * [Sampling species](https://github.com/AADavin/SimuLyon/wiki/Sampling-species)
 * [**Tutorial 1**. Testing Molecular Clock](https://github.com/AADavin/ZOMBI/wiki/Tutorial-%231:-Generating-data-to-test-Molecular-Clocks-inference)
 * [**Tutorial 2**. Empirical Rates of Genome Evolution](https://github.com/AADavin/ZOMBI/wiki/Tutorial-%232-Using-empirical-rates-of-Genome-Evolution)
