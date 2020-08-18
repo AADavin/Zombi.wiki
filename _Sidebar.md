@@ -5,6 +5,8 @@
   * [Lineage profiling (Tp)](https://github.com/AADavin/ZOMBI/wiki/Lineage-profiling-(Tp))
   * [Input tree (Ti)](https://github.com/AADavin/ZOMBI/wiki/Input-tree-(Ti))
   * [Massive Extinction (Tm)](https://github.com/AADavin/ZOMBI/wiki/Massive-Extinction-event-(Tm))
+  * [Birth-death-shift-process (Tm)](https://github.com/AADavin/ZOMBI/wiki/Birth-death-shift-process-(Ts))
+
 * [**Generating Genomes**](https://github.com/AADavin/SimuLyon/wiki/Generating-Genomes/)
   * [User-defined rates (Gu)](https://github.com/AADavin/ZOMBI/wiki/User-defined-rates-(Gu))
   * [Full genome (Gf)](https://github.com/AADavin/ZOMBI/wiki/Full-genome-(Gf))
