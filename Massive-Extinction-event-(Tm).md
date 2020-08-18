@@ -1,10 +1,9 @@
 This model allows the user to simulate a massive extinction event.
 At a given time, every extant lineage will become with a probability p. The situation then proceeds normally with the given speciation and extinction rates.
 
-An example of a tree simulated with the Tm mode (Complete tree on the left, Extant tree on the right)
+An example of a tree simulated with the Tm mode 
 
 ![Example Tm](https://github.com/AADavin/ZOMBI/blob/master/Images/TmComplete.png)
-![Example Tm](https://github.com/AADavin/ZOMBI/blob/master/Images/TmExtant.png)
 
 ## Parameters
 
