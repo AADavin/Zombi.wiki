@@ -18,6 +18,4 @@ computing **sequences** requires having computed previously **genomes** with the
 
 * [Generating a Sequences (S)](https://github.com/AADavin/ZOMBI/wiki/Generating-Sequences)
 
-Besides these three main modes, there are other 8 advanced modes that you can use to obtain species tree, genomes and sequences using different evolutionary models. Here you can see a table summarizing all the currently existing modes in Zombi:
-
-![](https://github.com/AADavin/ZOMBI/blob/master/Images/ZombiModes.png)
+Besides these three main modes, there are other 11 advanced modes that you can use to obtain species tree, genomes and sequences using different evolutionary models. 
