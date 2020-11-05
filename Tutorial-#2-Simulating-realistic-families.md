@@ -14,6 +14,7 @@ To compute the distance you can use the euclidean distance between the vectors w
 
 In our analysis, we can recover families that seem to match rather well the number of events found in the real datasets:
 
+![](https://github.com/AADavin/Zombi/blob/master/Images/1.Matching.png)
 
 
 
