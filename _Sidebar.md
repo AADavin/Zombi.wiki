@@ -17,5 +17,5 @@
   * [Shifting substitution rate (Ss)](https://github.com/AADavin/ZOMBI/wiki/Shifting-substitution-rate-(Ss))
 * [Sampling species](https://github.com/AADavin/SimuLyon/wiki/Sampling-species)
 * [**Tutorial 1**. Testing Molecular Clock](https://github.com/AADavin/ZOMBI/wiki/Tutorial-%231:-Generating-data-to-test-Molecular-Clocks-inference)
-* [**Tutorial 2**. Empirical Rates of Genome Evolution](https://github.com/AADavin/ZOMBI/wiki/Tutorial-%232-Simulating-realistic-families)
+* [**Tutorial 2**. Realistic families](https://github.com/AADavin/ZOMBI/wiki/Tutorial-%232-Simulating-realistic-families)
 
